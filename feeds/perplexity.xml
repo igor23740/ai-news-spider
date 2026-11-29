@@ -8,20 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:07:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:56:59 +0000</lastBuildDate>
     <item>
       <title>AI orchestration layer for enterprises: explained</title>
       <link>https://www.perplexity.ai/hub/blog/orchestration-layer</link>
       <description>Learn what an AI orchestration layer is, how it works, when enterprises need one, and how to implement it.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/orchestration-layer</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to create an internal search engine: a guide</title>
-      <link>https://www.perplexity.ai/hub/blog/internal-search</link>
-      <description>Learn how to create an internal search engine for your website or workplace: indexing, permissions, ranking, and more.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/internal-search</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Context compaction in AI: how it works and what to do</title>

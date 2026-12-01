@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 05 Nov 2026 21:24:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:58:55 +0000</lastBuildDate>
     <item>
-      <title>Where Synthetic Users Fail: Things the Internet doesn</title>
-      <link>https://inflection.ai/blog/where-synthetic-users-fail</link>
+      <title>Inflection AI Post-Training of NVIDIA Nemotron 3 Super Matches and Exceeds Safety Scores of Industry</title>
+      <link>https://inflection.ai/blog/training-nvidia-nemotron-3-super-safety</link>
       <description>Inflection AI is pioneering personal intelligence. We</description>
-      <guid isPermaLink="true">https://inflection.ai/blog/where-synthetic-users-fail</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://inflection.ai/blog/training-nvidia-nemotron-3-super-safety</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

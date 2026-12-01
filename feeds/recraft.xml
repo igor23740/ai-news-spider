@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:31:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:44:30 +0000</lastBuildDate>
     <item>
       <title>Best AI Illustration Generators for Designers, 2026</title>
       <link>https://www.recraft.ai/blog/best-ai-illustration-generators-2026</link>
@@ -38,11 +38,18 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>How to Make Stickers at Home: Design, Print, and Cut</title>
+      <link>https://www.recraft.ai/blog/how-to-make-stickers</link>
+      <description>How to Make Stickers at Home: Design, Print, and Cut</description>
+      <guid isPermaLink="true">https://www.recraft.ai/blog/how-to-make-stickers</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Best AI Image Generators in 2026, Tested on Design Work</title>
       <link>https://www.recraft.ai/blog/best-ai-image-generators</link>
       <description>Best AI Image Generators in 2026, Tested on Design Work</description>
       <guid isPermaLink="true">https://www.recraft.ai/blog/best-ai-image-generators</guid>
-      <pubDate>Tue, 01 Dec 2026 09:29:53 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 19:43:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

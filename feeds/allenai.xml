@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:40:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:54:18 +0000</lastBuildDate>
     <item>
       <title>Where scientists draw the line on AI agents</title>
       <link>https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents</link>
@@ -29,6 +29,13 @@
       <description>Olmicro is a suite of five fully open base language models, from 275 million to 2.7 billion parameters, released with intermediate checkpoints, training code, and evaluations so researchers can study how language models learn on modest compute.</description>
       <guid isPermaLink="true">https://allenai.org/blog/olmicro</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+      <link>https://allenai.org/blog/dr-tulu2</link>
+      <description>DR Tulu 2 is a fully open 4B-parameter deep research agent trained entirely in simulated search environments built with DR-Anything, a new framework for automatically generating search tasks and environments that researchers fully own.</description>
+      <guid isPermaLink="true">https://allenai.org/blog/dr-tulu2</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

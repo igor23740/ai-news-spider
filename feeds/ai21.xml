@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 12 Nov 2026 02:10:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:40:37 +0000</lastBuildDate>
     <item>
-      <title>Introducing Teel - Turbo-Efficient Execution Library for Agents (but not only)</title>
-      <link>https://www.ai21.com/blog/teel-turbo-efficient-execution-library</link>
-      <description>Teel is an open-source Python runtime that overlaps independent LLM and tool calls in plain sequential code. No async. Up to 8x faster on Tree of Thoughts.</description>
-      <guid isPermaLink="true">https://www.ai21.com/blog/teel-turbo-efficient-execution-library</guid>
-      <pubDate>Thu, 05 Nov 2026 06:57:11 +0000</pubDate>
+      <title>Hardening NVIDIA Nemotron Against Over-Reliance Risks</title>
+      <link>https://www.ai21.com/blog/hardening-nvidia-nemotron-against-over-reliance-risks</link>
+      <description>Post-trained NVIDIA Nemotron 3.5 Super VL improved from 28.7% to 72.3% on HumanAgencyBench, surpassing GPT-6.1 Sol and Claude Opus 5.5.</description>
+      <guid isPermaLink="true">https://www.ai21.com/blog/hardening-nvidia-nemotron-against-over-reliance-risks</guid>
+      <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

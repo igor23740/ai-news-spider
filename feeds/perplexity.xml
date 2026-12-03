@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:49:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:49:40 +0000</lastBuildDate>
     <item>
       <title>MCP vs. Skills: Key Differences &amp; When to Use Each</title>
       <link>https://www.perplexity.ai/hub/blog/mcp-vs-skills</link>
@@ -28,13 +28,6 @@
       <link>https://www.perplexity.ai/hub/blog/ai-tokens</link>
       <description>Learn what AI tokens are, how tokenization works, how to count tokens across models, and how to cut AI prompt costs.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-tokens</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Code Mode in the Agent API</title>
-      <link>https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</link>
-      <description>Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

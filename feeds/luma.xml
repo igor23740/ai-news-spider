@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:33:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:05:44 +0000</lastBuildDate>
     <item>
       <title>Brand Guidelines Template: What to Include, With Examples</title>
       <link>https://lumalabs.ai/news/brand-guidelines-template</link>
@@ -36,6 +36,76 @@
       <description>Audit every brand asset for logo, color, character, and messaging consistency. Use this step-by-step template to spot drift and keep campaigns on brand at work.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/brand-audit</guid>
       <pubDate>Sat, 05 Dec 2026 17:03:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brand Asset Management: How Brand Teams Keep Logos, Colors and Characters Consistent</title>
+      <link>https://lumalabs.ai/news/brand-asset-management</link>
+      <description>Manage brand assets in one place, control versions, and keep logos, colors, and characters consistent across AI-generated content and campaigns for every team!</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/brand-asset-management</guid>
+      <pubDate>Sat, 05 Dec 2026 17:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Brand Management Software for In-House Design Teams</title>
+      <link>https://lumalabs.ai/news/brand-management-software-in-house-design-teams</link>
+      <description>Compare 12 top brand management tools for in-house design teams. Explore asset libraries, approvals, integrations, and workflows that protect brand consistency.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/brand-management-software-in-house-design-teams</guid>
+      <pubDate>Sat, 05 Dec 2026 17:32:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brand Governance for AI Content: Approvals, Rules and Guardrails</title>
+      <link>https://lumalabs.ai/news/brand-governance-ai-content</link>
+      <description>Build brand governance for AI content with clear approvals, visual rules, and guardrails to keep logos, colors, claims, and campaigns consistent and compliant.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/brand-governance-ai-content</guid>
+      <pubDate>Sat, 05 Dec 2026 17:48:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Creative Brief Template: How Design Teams Brief People and AI</title>
+      <link>https://lumalabs.ai/news/creative-brief-template</link>
+      <description>Learn how to create a creative brief template for people and AI, with practical examples and tips for maintaining brand consistency across campaigns and assets.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/creative-brief-template</guid>
+      <pubDate>Sat, 05 Dec 2026 17:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Creative Operations: What It Is and How In-House Teams Run It With AI</title>
+      <link>https://lumalabs.ai/news/creative-operations</link>
+      <description>Discover how creative operations helps in-house teams streamline workflows, automate production with AI, manage assets, and maintain brand consistency across campaigns at scale.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/creative-operations</guid>
+      <pubDate>Sat, 05 Dec 2026 18:23:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Expression Sheet: How to Make a Character Expression Sheet With AI</title>
+      <link>https://lumalabs.ai/news/expression-sheet</link>
+      <description>Learn how to create AI character expression sheets, preserve facial consistency, refine emotions, and prepare characters for animation, games, and brand campaigns.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/expression-sheet</guid>
+      <pubDate>Sat, 05 Dec 2026 18:39:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Arcads Pricing: How Much Does It Cost in 2027?</title>
+      <link>https://lumalabs.ai/news/arcads-pricing</link>
+      <description>Compare Arcads pricing for 2027, including plans, credits, trial costs, and hidden expenses, to find the right AI creative platform for your campaigns.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/arcads-pricing</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adobe Firefly vs Midjourney: Which Is Better for Commercial Work?</title>
+      <link>https://lumalabs.ai/news/adobe-firefly-vs-midjourney</link>
+      <description>Compare Adobe Firefly vs Midjourney for commercial work, including image quality, editing, licensing, brand consistency, and campaign production. Is this conversation helpful so far?</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/adobe-firefly-vs-midjourney</guid>
+      <pubDate>Sat, 05 Dec 2026 20:11:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Higgsfield vs Veo: Which Makes Better AI Video?</title>
+      <link>https://lumalabs.ai/news/higgsfield-vs-veo</link>
+      <description>Compare Higgsfield vs Veo to find the right AI video generator for your creative workflow, from character consistency and native audio to professional editing and production control.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/higgsfield-vs-veo</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenArt vs Higgsfield: Which All-in-One AI Creative Tool Is Better?</title>
+      <link>https://lumalabs.ai/news/openart-vs-higgsfield</link>
+      <description>Compare OpenArt vs Higgsfield for AI image and video creation. Explore editing, brand consistency, production control, and campaign workflows with Luma AI.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/openart-vs-higgsfield</guid>
+      <pubDate>Sat, 05 Dec 2026 20:33:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

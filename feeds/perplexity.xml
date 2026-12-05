@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:01:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:00:38 +0000</lastBuildDate>
     <item>
       <title>MCP vs. Skills: Key Differences &amp; When to Use Each</title>
       <link>https://www.perplexity.ai/hub/blog/mcp-vs-skills</link>
@@ -28,6 +28,13 @@
       <link>https://www.perplexity.ai/hub/blog/ai-tokens</link>
       <description>Learn what AI tokens are, how tokenization works, how to count tokens across models, and how to cut AI prompt costs.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-tokens</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Perplexity defended against an autonomous AI attacker</title>
+      <link>https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</link>
+      <description>Perplexity detected and contained an autonomous AI agent probing its systems for cloud and AI-service credentials.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

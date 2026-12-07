@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:16:40 +0000</lastBuildDate>
     <item>
       <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
       <link>https://allenai.org/blog/dr-tulu2</link>
@@ -29,6 +29,20 @@
       <description>Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, training data, and code.</description>
       <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</title>
+      <link>https://allenai.org/blog/weather-downscaling</link>
+      <description>Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain, trained only on weather stations.</description>
+      <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One week, four new tools to help researchers study and build AI</title>
+      <link>https://allenai.org/blog/beyond-the-model</link>
+      <description>Beyond the Model is a series of releases spanning model training, scientific and web research agents, and multimodal AI, making the entire stack behind AI available to the research community.</description>
+      <guid isPermaLink="true">https://allenai.org/blog/beyond-the-model</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

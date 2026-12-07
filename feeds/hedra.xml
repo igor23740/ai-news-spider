@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:07:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:01:34 +0000</lastBuildDate>
     <item>
-      <title>Hedra uses mechanistic interpretability for continual learning in robotics</title>
-      <link>https://www.hedra.com/blog/hedra-uses-mechanistic-interpretability-for-continual-learning-in-robotics</link>
-      <description>TL;DR: We showed NVIDIA’s Cosmos3-Edge-Policy the same scenes in normal and low light and measured how its predicted actions changed.</description>
-      <guid isPermaLink="true">https://www.hedra.com/blog/hedra-uses-mechanistic-interpretability-for-continual-learning-in-robotics</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <title>Hedra Megakernels Tops 53 OpenRouter Routes in DeepSeek-V4.1</title>
+      <link>https://www.hedra.com/blog/hedra-megakernels-tops-53-openrouter-routes-in-deepseek-v4-1-flash-decode-comparison</link>
+      <description>TL;DR: Hedra Ultrafast served 16 concurrent DeepSeek-V4.1-Flash-1017 requests at a median of 1,228 output tokens/s per stream, with Hedra Megakernels…</description>
+      <guid isPermaLink="true">https://www.hedra.com/blog/hedra-megakernels-tops-53-openrouter-routes-in-deepseek-v4-1-flash-decode-comparison</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

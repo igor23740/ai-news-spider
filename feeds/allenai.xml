@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:12:16 +0000</lastBuildDate>
-    <item>
-      <title>One week, four new tools to help researchers study and build AI</title>
-      <link>https://allenai.org/blog/beyond-the-model</link>
-      <description>Beyond the Model is a series of releases spanning model training, scientific and web research agents, and multimodal AI, making the entire stack behind AI available to the research community.</description>
-      <guid isPermaLink="true">https://allenai.org/blog/beyond-the-model</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-      <link>https://allenai.org/blog/olmicro</link>
-      <description>Olmicro is a suite of five fully open base language models, from 275 million to 2.7 billion parameters, released with intermediate checkpoints, training code, and evaluations so researchers can study how language models learn on modest compute.</description>
-      <guid isPermaLink="true">https://allenai.org/blog/olmicro</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 02:09:40 +0000</lastBuildDate>
     <item>
       <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
       <link>https://allenai.org/blog/dr-tulu2</link>

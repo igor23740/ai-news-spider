@@ -8,12 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:32:28 +0000</lastBuildDate>
     <item>
-      <title>Introducing Music V2, Our Groundbreaking New Music Model</title>
-      <link>https://elevenlabs.io/blog/introducing-music-v2</link>
-      <description>Better vocals, instrumentation, and arrangement across every genre, improved multilingual support plus capabilities that weren</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-music-v2</guid>
+      <title>AI Agents For Government: ElevenLabs For Government</title>
+      <link>https://elevenlabs.io/blog/introducing-elevenlabs-for-government</link>
+      <description>Discover ElevenLabs for Government, voice and chat agents that give residents 24/7 multilingual support, from benefits and permits to crisis hotlines.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenlabs-for-government</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:03:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:44:04 +0000</lastBuildDate>
     <item>
       <title>How Indosat uses AI and digital twins to manage network security risks</title>
       <link>https://www.artificialintelligence-news.com/news/indosat-ai-digital-twins-network-security</link>
@@ -71,6 +71,13 @@
       <description>A single photo used to be the end of the creative process. Now it is often the starting point.</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/beyond-static-photos-how-free-image-to-video-ai-is-transforming-content-creation</guid>
       <pubDate>Mon, 07 Dec 2026 16:26:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>UAE joins global effort to standardise AI</title>
+      <link>https://www.artificialintelligence-news.com/news/uae-ai-powered-cybersecurity-framework</link>
+      <description>The UAE helps shape AI-powered cybersecurity frameworks for automated threat detection and human oversight.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/uae-ai-powered-cybersecurity-framework</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

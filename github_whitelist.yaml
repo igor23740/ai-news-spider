@@ -1,5 +1,5 @@
 # GitHub-репозитории для трека "GitHub releases" → releases.atom → n8n rss_feeds (категория ai-skills)
-# Обновлено 2026-05-30.
+# Обновлено 2026-12-09.
 #
 # КРИТЕРИЙ ОТБОРА (правило владельца):
 #   1) Только НАСТОЯЩИЕ GitHub Releases (releases.atom непустой = финализированный артефакт).
@@ -38,6 +38,10 @@ repos:
   - repo: google/adk-python
     vendor: Google
     feed_url: https://github.com/google/adk-python/releases.atom
+  - repo: google-antigravity/antigravity-cli
+    vendor: Google
+    feed_url: https://github.com/google-antigravity/antigravity-cli/releases.atom
+    note: добавлено 2026-12-09; стабильные релизы без prerelease-шума
 
   # --- Инструменты/фреймворки с реальными релизами (проверено 2026-05-30) ---
   - repo: cline/cline

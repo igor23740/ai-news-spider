@@ -20,6 +20,7 @@ diag/
 
 # рабочие артефакты Claude-сессий (не в публичный репо)
 .agents/
+.claude/
 .github/agents/
 .n8nac/
 AGENTS.md

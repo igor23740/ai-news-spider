@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 26 Oct 2026 20:14:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:55:40 +0000</lastBuildDate>
     <item>
-      <title>Train Muse Glimmer for free: Our recipe for out</title>
-      <link>https://fireworks.ai/blog/train-muse-glimmer-for-free</link>
-      <description>Fireworks Free Weights Club kicks off with Muse Glimmer: better predictions on Kalshi, a reproducible training recipe, and free SFT through November 30.</description>
-      <guid isPermaLink="true">https://fireworks.ai/blog/train-muse-glimmer-for-free</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Practitioners show where open models are closing the performance gap on real work</title>
+      <link>https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work</link>
+      <description>The Specialized Intelligence Index expands to 134 benchmarks across 20 fields, a one-stop destination for model evals on real work, complete with new ways to compare models, explore the rankings, and track progress over time.</description>
+      <guid isPermaLink="true">https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

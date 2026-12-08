@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:44:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:57:05 +0000</lastBuildDate>
     <item>
       <title>How Indosat uses AI and digital twins to manage network security risks</title>
       <link>https://www.artificialintelligence-news.com/news/indosat-ai-digital-twins-network-security</link>
@@ -78,6 +78,27 @@
       <description>The UAE helps shape AI-powered cybersecurity frameworks for automated threat detection and human oversight.</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/uae-ai-powered-cybersecurity-framework</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ICS.AI launches SMART: Harness to ‘reprint’ public software</title>
+      <link>https://www.artificialintelligence-news.com/news/ics-ai-smart-harness-to-reprint-public-software</link>
+      <description>ICS.AI has launched SMART: Harness, a platform for “reprinting” legacy public sector software in the age of AI.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/ics-ai-smart-harness-to-reprint-public-software</guid>
+      <pubDate>Tue, 08 Dec 2026 15:52:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Red Hat AI 3.6 puts agents under strict control</title>
+      <link>https://www.artificialintelligence-news.com/news/red-hat-ai-3-6-agents-under-strict-control</link>
+      <description>Give an AI agent live credentials and production systems, and you need hard boundaries first, Red Hat says.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/red-hat-ai-3-6-agents-under-strict-control</guid>
+      <pubDate>Tue, 08 Dec 2026 16:32:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>5 AI banking platform providers to watch in agentic banking</title>
+      <link>https://www.artificialintelligence-news.com/news/5-ai-banking-platform-providers-watch-agentic-banking</link>
+      <description>For a bank evaluating software, the practical question is which tasks it can entrust to an agent and how much authority each one requires.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/5-ai-banking-platform-providers-watch-agentic-banking</guid>
+      <pubDate>Tue, 08 Dec 2026 17:03:52 +0000</pubDate>
     </item>
   </channel>
 </rss>

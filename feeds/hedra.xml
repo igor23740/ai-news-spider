@@ -8,11 +8,11 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:20:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:48:19 +0000</lastBuildDate>
     <item>
       <title>Hedra Megakernels Tops 53 OpenRouter Routes in DeepSeek-V4.1</title>
       <link>https://www.hedra.com/blog/hedra-megakernels-tops-53-openrouter-routes-in-deepseek-v4-1-flash-decode-comparison</link>
-      <description>TL;DR: Hedra Ultrafast served 16 concurrent DeepSeek-V4.1-Flash-1017 requests at a median of 1,228 output tokens/s per stream, with Hedra Megakernels…</description>
+      <description>TL;DR: Hedra Megakernels powered DeepSeek-V4.1-Flash-1017 at a median of 1,228 output tokens/s per stream with 16 requests in flight.</description>
       <guid isPermaLink="true">https://www.hedra.com/blog/hedra-megakernels-tops-53-openrouter-routes-in-deepseek-v4-1-flash-decode-comparison</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
     </item>

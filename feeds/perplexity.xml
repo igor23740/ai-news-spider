@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:59:49 +0000</lastBuildDate>
-    <item>
-      <title>Comet Browser vs. Chrome: Key Differences &amp; Comparison</title>
-      <link>https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome</link>
-      <description>Compare Comet Browser vs. Chrome across search, AI assistants, agentic browsing, privacy, and extensions.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI tokens explained: the cost of every AI prompt</title>
-      <link>https://www.perplexity.ai/hub/blog/ai-tokens</link>
-      <description>Learn what AI tokens are, how tokenization works, how to count tokens across models, and how to cut AI prompt costs.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-tokens</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 04:57:43 +0000</lastBuildDate>
     <item>
       <title>Prompt bloat: causes, costs, and fixes</title>
       <link>https://www.perplexity.ai/hub/blog/prompt-bloat</link>
@@ -31,11 +17,39 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Introducing Code Mode in the Agent API</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</link>
+      <description>Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>AI sycophancy: why chatbots agree (and how to stop it)</title>
       <link>https://www.perplexity.ai/hub/blog/ai-sycophancy</link>
       <description>Learn what AI sycophancy is, why chatbots agree with you, how to spot it, and practical ways to get honest AI answers.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-sycophancy</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deterministic AI: Definitions, Limits, and LLM Consistency</title>
+      <link>https://www.perplexity.ai/hub/blog/deterministic-ai</link>
+      <description>Learn what deterministic AI is, how it differs from probabilistic AI, its limits, and how close LLMs can get.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/deterministic-ai</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Perplexity defends at machine speed</title>
+      <link>https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed</link>
+      <description>Perplexity uses agents to triage alerts, patch vulnerabilities, and contain threats with human approval.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI watermarking: how it works and what it proves</title>
+      <link>https://www.perplexity.ai/hub/blog/ai-watermarking</link>
+      <description>Learn how AI watermarking works for text, images, and video, which AI tools add watermarks, and how to check for them.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-watermarking</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

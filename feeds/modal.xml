@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:56:51 +0000</lastBuildDate>
-    <item>
-      <title>Introducing the Modal Cyber Defense Program</title>
-      <link>https://modal.com/blog/introducing-cyber-defense-program</link>
-      <description>Introducing the Modal Cyber Defense Program</description>
-      <guid isPermaLink="true">https://modal.com/blog/introducing-cyber-defense-program</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 01:11:17 +0000</lastBuildDate>
     <item>
       <title>How Kepler built a model factory on Modal to read every number in a firm</title>
       <link>https://modal.com/blog/kepler-case-study</link>
@@ -28,6 +21,13 @@
       <link>https://modal.com/blog/datology-synthetic-data-generation</link>
       <description>Datology, a data curation platform, used Modal to generate 800B tokens of synthetic data with over two dozen models.</description>
       <guid isPermaLink="true">https://modal.com/blog/datology-synthetic-data-generation</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reprogramming kernels for Rubin</title>
+      <link>https://modal.com/blog/reprogramming-rubin</link>
+      <description>Rubin is here. Read what we learned optimizing LLM inference on it.</description>
+      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -8,12 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:56:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:13:13 +0000</lastBuildDate>
     <item>
-      <title>ElevenMusic: Discover, Remix, Create, And Earn From Music</title>
-      <link>https://elevenlabs.io/blog/introducing-elevenmusic</link>
-      <description>The AI-powered platform for music discovery and creation, built on top of the ElevenLabs fully licensed music model.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenmusic</guid>
+      <title>ElevenLabs — Introducing ElevenLabs Image &amp; Video</title>
+      <link>https://elevenlabs.io/blog/introducing-elevenlabs-image-and-video</link>
+      <description>The best audio, image, and video models. Use Veo, Sora, Kling, Wan, Seedance for visuals, then combine with voices, music, and SFX from ElevenLabs.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenlabs-image-and-video</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

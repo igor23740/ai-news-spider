@@ -8,13 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:58:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:14:15 +0000</lastBuildDate>
     <item>
       <title>Introducing Krea Bots</title>
       <link>https://www.krea.ai/blog/introducing-krea-bots</link>
       <description>Krea Bots are AI teammates with a face, a job and a memory. Message them like colleagues and get finished images, video, sound and 3D back.</description>
       <guid isPermaLink="true">https://www.krea.ai/blog/introducing-krea-bots</guid>
       <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Krea Originals 02: RECESS</title>
+      <link>https://www.krea.ai/blog/krea-originals-02-recess</link>
+      <description>Krea Originals are short films from Krea. Here is how RECESS was made: one Nodes canvas, Krea 2 Turbo for characters and locations, Seedance 2.5 for every scene, and prompts written in Claude.</description>
+      <guid isPermaLink="true">https://www.krea.ai/blog/krea-originals-02-recess</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making Diffusion Go Faster</title>
+      <link>https://www.krea.ai/blog/making-diffusion-go-faster</link>
+      <description>How we serve Krea 3 at 5–6 seconds of denoising for a 2K edit on B300s: rowwise NVFP4 GEMMs, fused CuTe DSL kernels, allgather sequence parallelism, CFG skipping, and timestep caching.</description>
+      <guid isPermaLink="true">https://www.krea.ai/blog/making-diffusion-go-faster</guid>
+      <pubDate>Wed, 09 Dec 2026 06:15:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

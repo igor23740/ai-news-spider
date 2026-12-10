@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:54:28 +0000</lastBuildDate>
-    <item>
-      <title>Introducing FLUX 3.1 Image</title>
-      <link>https://bfl.ai/blog/flux-3-1</link>
-      <description>FLUX 3.1 Image is the fastest frontier image model in the world.</description>
-      <guid isPermaLink="true">https://bfl.ai/blog/flux-3-1</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 05:28:54 +0000</lastBuildDate>
     <item>
       <title>FLUX 3.1 Video: Ranked #1 for reference-to-video</title>
       <link>https://bfl.ai/blog/flux-3-1-video</link>

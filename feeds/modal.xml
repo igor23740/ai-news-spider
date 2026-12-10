@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:52:51 +0000</lastBuildDate>
-    <item>
-      <title>How Kepler built a model factory on Modal to read every number in a firm</title>
-      <link>https://modal.com/blog/kepler-case-study</link>
-      <description>Learn how Kepler runs their entire ML lifecycle on Modal, from raw data prep and distributed training to evaluation and inference.</description>
-      <guid isPermaLink="true">https://modal.com/blog/kepler-case-study</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 05:27:39 +0000</lastBuildDate>
     <item>
       <title>Powering 800B tokens of synthetic data generation in just 14 days with Modal</title>
       <link>https://modal.com/blog/datology-synthetic-data-generation</link>

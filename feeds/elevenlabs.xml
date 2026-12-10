@@ -8,19 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:13:28 +0000</lastBuildDate>
     <item>
       <title>Introducing ElevenAI: Building For The Hybrid Workforce</title>
       <link>https://elevenlabs.io/blog/elevenai</link>
       <description>Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.</description>
       <guid isPermaLink="true">https://elevenlabs.io/blog/elevenai</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Eleven Realtime: A Simpler Way To Build Natural Voice Agents</title>
-      <link>https://elevenlabs.io/blog/realtime</link>
-      <description>Eleven Realtime is a new class of Speech to Speech models for voice agents that sound natural. Available in ElevenAgents and the Realtime API.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/realtime</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

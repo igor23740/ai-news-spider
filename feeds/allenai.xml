@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:51:39 +0000</lastBuildDate>
-    <item>
-      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-      <link>https://allenai.org/blog/molmo3</link>
-      <description>Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, training data, and code.</description>
-      <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 05:26:22 +0000</lastBuildDate>
     <item>
       <title>Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</title>
       <link>https://allenai.org/blog/weather-downscaling</link>

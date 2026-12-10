@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:13:34 +0000</lastBuildDate>
     <item>
       <title>FLUX 3.1 Video: Ranked #1 for reference-to-video</title>
       <link>https://bfl.ai/blog/flux-3-1-video</link>
       <description>FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound.</description>
       <guid isPermaLink="true">https://bfl.ai/blog/flux-3-1-video</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A note from the team: Black Forest Labs acquires mimic robotics</title>
+      <link>https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics</link>
+      <description>Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company, and we couldn</description>
+      <guid isPermaLink="true">https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

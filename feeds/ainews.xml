@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:27:55 +0000</lastBuildDate>
-    <item>
-      <title>How Microsoft traced an AI</title>
-      <link>https://www.artificialintelligence-news.com/news/microsoft-ai-assisted-intrusion-cyberstrikeai-detection</link>
-      <description>An AI-assisted intrusion reached ISP subscriber records in minutes, but Microsoft found the speed left traces defenders can detect.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/microsoft-ai-assisted-intrusion-cyberstrikeai-detection</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 09:12:18 +0000</lastBuildDate>
     <item>
       <title>INT21 deploys AI agent swarms for enterprise threat response</title>
       <link>https://www.artificialintelligence-news.com/news/int21-deploys-ai-agent-swarms-for-enterprise-threat-response</link>

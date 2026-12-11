@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:37:33 +0000</lastBuildDate>
     <item>
       <title>Brand Guidelines Template: What to Include, With Examples</title>
       <link>https://lumalabs.ai/news/brand-guidelines-template</link>
@@ -148,6 +148,34 @@
       <description>Compare the best creative-as-a-service platforms for brand teams. Explore subscription creative services, AI-powered tools, and how Luma streamlines campaign production.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/creative-service-platforms-brand-teams</guid>
       <pubDate>Fri, 11 Dec 2026 04:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Meta AI Video Generator Alternatives</title>
+      <link>https://lumalabs.ai/news/meta-ai-video-generator-alternatives</link>
+      <description>Compare the best Meta AI video generator alternatives, including Luma, Veo, Runway, and Kling, for professional video production, editing, and campaign workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/meta-ai-video-generator-alternatives</guid>
+      <pubDate>Fri, 11 Dec 2026 05:25:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>ComfyUI Alternatives: 8 Tools for Designers Who Don</title>
+      <link>https://lumalabs.ai/news/comfyui-alternatives</link>
+      <description>Explore 8 ComfyUI alternatives for designers, comparing AI image tools that simplify editing, streamline revisions, and scale creative campaigns without node graphs.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/comfyui-alternatives</guid>
+      <pubDate>Fri, 11 Dec 2026 07:29:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adobe Firefly Alternatives for Brand Teams That Need Commercially Safe AI Video</title>
+      <link>https://lumalabs.ai/news/adobe-firefly-alternatives</link>
+      <description>Explore 7 Adobe Firefly alternatives for brand teams, comparing commercial licensing, AI video generation, creative control, and enterprise-ready production workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/adobe-firefly-alternatives</guid>
+      <pubDate>Fri, 11 Dec 2026 07:50:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Luma vs Nano Banana: Is Gemini Good Enough for Brand Work?</title>
+      <link>https://lumalabs.ai/news/luma-vs-nano-banana</link>
+      <description>Compare Luma vs Nano Banana for brand work. Explore AI image generation, video production, precision editing, brand consistency, and scalable campaign workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/luma-vs-nano-banana</guid>
+      <pubDate>Fri, 11 Dec 2026 08:06:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

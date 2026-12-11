@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:29:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:29:59 +0000</lastBuildDate>
     <item>
       <title>Deterministic AI: Definitions, Limits, and LLM Consistency</title>
       <link>https://www.perplexity.ai/hub/blog/deterministic-ai</link>
@@ -36,6 +36,13 @@
       <description>Learn what MCP resources are, how they differ from tools and prompts, their protocol methods, and when to use them.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/mcp-resources</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Is Tokenmaxxing, and Does It Have Business Value?</title>
+      <link>https://www.perplexity.ai/hub/blog/tokenmaxxing</link>
+      <description>Learn what tokenmaxxing is, why companies abandoned AI usage leaderboards, and how value-oriented AI delivers real ROI.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/tokenmaxxing</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

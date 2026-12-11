@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:30:14 +0000</lastBuildDate>
     <item>
       <title>Cohere Transcribe 2.0: robust speech recognition with timestamps</title>
       <link>https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07</link>
@@ -22,6 +22,13 @@
       <description>On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single mod</description>
       <guid isPermaLink="true">https://cohere.com/research/papers/recovery-transfer-and-forgetting-with-on-policy-distillation-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness</title>
+      <link>https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10</link>
+      <description>During reinforcement learning, a judge is often used to evaluate the policy solutions against explicit criteria to improve reward design beyond functional</description>
+      <guid isPermaLink="true">https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:37:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:35:25 +0000</lastBuildDate>
     <item>
       <title>Brand Guidelines Template: What to Include, With Examples</title>
       <link>https://lumalabs.ai/news/brand-guidelines-template</link>
@@ -176,6 +176,41 @@
       <description>Compare Luma vs Nano Banana for brand work. Explore AI image generation, video production, precision editing, brand consistency, and scalable campaign workflows.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/luma-vs-nano-banana</guid>
       <pubDate>Fri, 11 Dec 2026 08:06:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>25 Physical AI and Generative Video Trends Shaping Creative Production in 2027</title>
+      <link>https://lumalabs.ai/news/physical-ai-andgenerative-video-trends</link>
+      <description>Explore 25 physical AI and generative video trends shaping creative production in 2027, with market data, adoption statistics, and insights for smarter campaigns.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/physical-ai-andgenerative-video-trends</guid>
+      <pubDate>Fri, 11 Dec 2026 12:24:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>25 AI Content Creation Speed Statistics for Agencies</title>
+      <link>https://lumalabs.ai/news/ai-content-creation-speed-statistics</link>
+      <description>Discover 25 AI content creation statistics showing how agencies cut production time, scale output, accelerate video workflows, and deliver campaigns faster.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-content-creation-speed-statistics</guid>
+      <pubDate>Fri, 11 Dec 2026 12:46:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>28 Generative AI in Marketing Video Production Statistics</title>
+      <link>https://lumalabs.ai/news/generative-ai-marketing-video-production-statistics</link>
+      <description>Explore 28 generative AI marketing video production statistics covering market growth, adoption, ROI, performance, and trends shaping creative workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/generative-ai-marketing-video-production-statistics</guid>
+      <pubDate>Fri, 11 Dec 2026 13:09:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>28 AI Agents Multimodal Output Statistics Shaping Creative Production in 2027</title>
+      <link>https://lumalabs.ai/news/ai-agents-multimodal-output-statistics</link>
+      <description>Explore 28 AI agent and multimodal output statistics for 2027, revealing market growth, enterprise adoption, productivity gains, and creative production trends.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-agents-multimodal-output-statistics</guid>
+      <pubDate>Fri, 11 Dec 2026 13:29:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>25 AI Video Marketing Statistics and Real Creative Team Performance in 2027</title>
+      <link>https://lumalabs.ai/news/ai-video-marketing-statistics</link>
+      <description>Explore 25 AI video marketing statistics for 2027, covering adoption, production costs, campaign performance, and real-world creative team results.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-video-marketing-statistics</guid>
+      <pubDate>Fri, 11 Dec 2026 13:49:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

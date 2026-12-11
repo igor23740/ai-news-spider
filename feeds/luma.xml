@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:56:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:24:35 +0000</lastBuildDate>
     <item>
       <title>Brand Guidelines Template: What to Include, With Examples</title>
       <link>https://lumalabs.ai/news/brand-guidelines-template</link>
@@ -106,6 +106,48 @@
       <description>Compare OpenArt vs Higgsfield for AI image and video creation. Explore editing, brand consistency, production control, and campaign workflows with Luma AI.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/openart-vs-higgsfield</guid>
       <pubDate>Sat, 05 Dec 2026 20:33:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Product Video Generators for Creative Teams</title>
+      <link>https://lumalabs.ai/news/ai-product-video-generators-creative-teams</link>
+      <description>Compare the 8 best AI product video generators for creative teams, including features, editing controls, product consistency, and campaign workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-product-video-generators-creative-teams</guid>
+      <pubDate>Fri, 11 Dec 2026 03:10:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Video Extenders: Make Clips Longer Without Reshooting</title>
+      <link>https://lumalabs.ai/news/ai-video-extenders</link>
+      <description>Extend short clips without reshooting using the best AI video extenders. Compare tools for seamless motion, visual consistency, creative control, and production workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-video-extenders</guid>
+      <pubDate>Fri, 11 Dec 2026 03:28:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Video Production Companies for Brands, and When a Platform Is Enough</title>
+      <link>https://lumalabs.ai/news/ai-video-production-companies</link>
+      <description>Compare five AI video production companies and discover when brands should outsource creative work or use platforms like Luma for faster, scalable campaign production.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-video-production-companies</guid>
+      <pubDate>Fri, 11 Dec 2026 03:43:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Creative Testing Tools for Paid Social Teams</title>
+      <link>https://lumalabs.ai/news/creative-testing-tools-paid-social-teams</link>
+      <description>Compare the best creative testing tools for paid social teams, from AI-powered production platforms to native A/B testing and analytics tools that improve ad performance.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/creative-testing-tools-paid-social-teams</guid>
+      <pubDate>Fri, 11 Dec 2026 04:22:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Video Localization Tools for Global Ad Campaigns</title>
+      <link>https://lumalabs.ai/news/ai-video-localization-tools</link>
+      <description>Compare the best AI video localization tools for global ad campaigns, from voice dubbing and lip-sync to visual adaptation and brand consistency across markets.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-video-localization-tools</guid>
+      <pubDate>Fri, 11 Dec 2026 04:43:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Creative-as-a-Service Platforms for Brand Teams</title>
+      <link>https://lumalabs.ai/news/creative-service-platforms-brand-teams</link>
+      <description>Compare the best creative-as-a-service platforms for brand teams. Explore subscription creative services, AI-powered tools, and how Luma streamlines campaign production.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/creative-service-platforms-brand-teams</guid>
+      <pubDate>Fri, 11 Dec 2026 04:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

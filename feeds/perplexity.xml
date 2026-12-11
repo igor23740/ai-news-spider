@@ -8,28 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:39:22 +0000</lastBuildDate>
-    <item>
-      <title>Prompt bloat: causes, costs, and fixes</title>
-      <link>https://www.perplexity.ai/hub/blog/prompt-bloat</link>
-      <description>What prompt bloat is, why it raises LLM costs and slows responses, and 9 ways to cut bloat without losing accuracy.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/prompt-bloat</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Code Mode in the Agent API</title>
-      <link>https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</link>
-      <description>Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI sycophancy: why chatbots agree (and how to stop it)</title>
-      <link>https://www.perplexity.ai/hub/blog/ai-sycophancy</link>
-      <description>Learn what AI sycophancy is, why chatbots agree with you, how to spot it, and practical ways to get honest AI answers.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-sycophancy</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 07:17:04 +0000</lastBuildDate>
     <item>
       <title>Deterministic AI: Definitions, Limits, and LLM Consistency</title>
       <link>https://www.perplexity.ai/hub/blog/deterministic-ai</link>
@@ -43,6 +22,20 @@
       <description>Learn how AI watermarking works for text, images, and video, which AI tools add watermarks, and how to check for them.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/ai-watermarking</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the browser in the Agent API</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
+      <description>Agents in the Agent API can now use a Chromium browser to reach pages that search and fetch can</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Are MCP Resources? Components, Types &amp; Methods</title>
+      <link>https://www.perplexity.ai/hub/blog/mcp-resources</link>
+      <description>Learn what MCP resources are, how they differ from tools and prompts, their protocol methods, and when to use them.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/mcp-resources</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,20 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:50:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:16:31 +0000</lastBuildDate>
     <item>
       <title>Introducing ElevenAI: Building For The Hybrid Workforce</title>
       <link>https://elevenlabs.io/blog/elevenai</link>
       <description>Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.</description>
       <guid isPermaLink="true">https://elevenlabs.io/blog/elevenai</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scaling Multilingual Diplomacy During The Polish Presidency Of The Council Of The EU</title>
-      <link>https://elevenlabs.io/blog/scaling-multilingual-diplomacy-during-the-polish-presidency-of-the-council-of-the-eu</link>
-      <description>How the Polish Presidency used ElevenLabs to dub ministerial meetings at scale.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/scaling-multilingual-diplomacy-during-the-polish-presidency-of-the-council-of-the-eu</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

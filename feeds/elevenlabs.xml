@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:47:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:12:25 +0000</lastBuildDate>
     <item>
       <title>Introducing ElevenAI: Building For The Hybrid Workforce</title>
       <link>https://elevenlabs.io/blog/elevenai</link>
       <description>Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.</description>
       <guid isPermaLink="true">https://elevenlabs.io/blog/elevenai</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ElevenLabs: Strengthening And Protecting Elections</title>
+      <link>https://elevenlabs.io/blog/elections</link>
+      <description>Voice AI can be a powerful tool for democracy. Here</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/elections</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

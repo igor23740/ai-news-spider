@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:07:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:54:03 +0000</lastBuildDate>
     <item>
-      <title>Hedra Megakernels Tops 53 OpenRouter Routes in DeepSeek-V4.1</title>
-      <link>https://www.hedra.com/blog/hedra-megakernels-tops-53-openrouter-routes-in-deepseek-v4-1-flash-decode-comparison</link>
-      <description>TL;DR: Hedra Megakernels powered DeepSeek-V4.1-Flash-1017 at a median of 1,228 output tokens/s per stream with 16 requests in flight.</description>
-      <guid isPermaLink="true">https://www.hedra.com/blog/hedra-megakernels-tops-53-openrouter-routes-in-deepseek-v4-1-flash-decode-comparison</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Hedra’s mINT framework guided H3 to 98% on selective motion in 36 GPU</title>
+      <link>https://www.hedra.com/blog/mint-guided-post-training-minimax-h3-selective-motion</link>
+      <description>TL;DR. Hedra’s mechanistic interpretability framework, mINT, pinpointed three of MiniMax H3’s 2,800 attention heads.</description>
+      <guid isPermaLink="true">https://www.hedra.com/blog/mint-guided-post-training-minimax-h3-selective-motion</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

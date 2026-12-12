@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:51:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:56:20 +0000</lastBuildDate>
     <item>
-      <title>Practitioners show where open models are closing the performance gap on real work</title>
-      <link>https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work</link>
-      <description>The Specialized Intelligence Index expands to 134 benchmarks across 20 fields, a one-stop destination for model evals on real work, complete with new ways to compare models, explore the rankings, and track progress over time.</description>
-      <guid isPermaLink="true">https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>What Zero Data Retention means at Fireworks</title>
+      <link>https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks</link>
+      <description>Zero Data Retention is the default for Fireworks inference, Nexus, and Training API requests. What we keep, what we don</description>
+      <guid isPermaLink="true">https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

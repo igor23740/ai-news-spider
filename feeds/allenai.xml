@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:35:11 +0000</lastBuildDate>
     <item>
       <title>Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</title>
       <link>https://allenai.org/blog/weather-downscaling</link>

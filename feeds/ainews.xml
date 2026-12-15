@@ -8,28 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:14:11 +0000</lastBuildDate>
-    <item>
-      <title>ICS.AI launches SMART: Harness to ‘reprint’ public software</title>
-      <link>https://www.artificialintelligence-news.com/news/ics-ai-smart-harness-to-reprint-public-software</link>
-      <description>ICS.AI has launched SMART: Harness, a platform for “reprinting” legacy public sector software in the age of AI.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/ics-ai-smart-harness-to-reprint-public-software</guid>
-      <pubDate>Tue, 08 Dec 2026 15:52:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Red Hat AI 3.6 puts agents under strict control</title>
-      <link>https://www.artificialintelligence-news.com/news/red-hat-ai-3-6-agents-under-strict-control</link>
-      <description>Give an AI agent live credentials and production systems, and you need hard boundaries first, Red Hat says.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/red-hat-ai-3-6-agents-under-strict-control</guid>
-      <pubDate>Tue, 08 Dec 2026 16:32:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>5 AI banking platform providers to watch in agentic banking</title>
-      <link>https://www.artificialintelligence-news.com/news/5-ai-banking-platform-providers-watch-agentic-banking</link>
-      <description>For a bank evaluating software, the practical question is which tasks it can entrust to an agent and how much authority each one requires.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/5-ai-banking-platform-providers-watch-agentic-banking</guid>
-      <pubDate>Tue, 08 Dec 2026 17:03:52 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 22:14:06 +0000</lastBuildDate>
     <item>
       <title>OpenAI deploys Codex to map NemesIIS exposure</title>
       <link>https://www.artificialintelligence-news.com/news/openai-deploys-codex-to-map-nemesiis-exposure</link>
@@ -85,6 +64,13 @@
       <description>Huawei introduces three AI agents to help enterprises detect threats and automate incident response across networks.</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/huawei-ai-agents-cybersecurity-middle-east</guid>
       <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NVIDIA launches Nemotron 3.5 decision model for agents</title>
+      <link>https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents</link>
+      <description>NVIDIA has released Nemotron 3.5 Decision, an open 8B model that picks options for each agent step.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents</guid>
+      <pubDate>Tue, 15 Dec 2026 16:55:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

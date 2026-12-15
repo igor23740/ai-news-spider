@@ -8,13 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:43:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:47:42 +0000</lastBuildDate>
     <item>
       <title>Training the next Olmo with Google Cloud TPUs</title>
       <link>https://allenai.org/blog/google-cloud-neurips</link>
       <description>At NeurIPS, we’re sharing early results from our research collaboration with Google Cloud and fresh insights from training our next fully open language model.</description>
       <guid isPermaLink="true">https://allenai.org/blog/google-cloud-neurips</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+      <link>https://allenai.org/blog/molmo3</link>
+      <description>Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, training data, and code.</description>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
+      <link>https://allenai.org/blog/specter3</link>
+      <description>SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.</description>
+      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

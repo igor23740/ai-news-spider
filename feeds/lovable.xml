@@ -8,119 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:58:03 +0000</lastBuildDate>
-    <item>
-      <title>Lovable + Cerebras: investing in infrastructure that keeps up with your ideas</title>
-      <link>https://lovable.dev/blog/cerebras-partnership</link>
-      <description>Lovable is partnering with Cerebras to build toward dramatically reduced response times by 2027, so you spend less time waiting and more time building.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/cerebras-partnership</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>We just raised $400M in Series C funding to help people run their businesses</title>
-      <link>https://lovable.dev/blog/series-c</link>
-      <description>Lovable has raised $400 million in Series C funding at a $13.3 billion valuation, led by Menlo Ventures and the Scaleup Europe Fund, managed by EQT.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/series-c</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable now builds with Fable 5.1</title>
-      <link>https://lovable.dev/blog/fable-5-1-now-in-lovable</link>
-      <description>Lovable now builds with Fable 5.1</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/fable-5-1-now-in-lovable</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing the Lovable Partner Program</title>
-      <link>https://lovable.dev/blog/introducing-lovable-partner-program</link>
-      <description>The Lovable Partner Program helps experts and solution providers grow, and gives companies a trusted way to find partners who can build what they need.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/introducing-lovable-partner-program</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable + Salesforce: build the apps your team needs, where your team already works</title>
-      <link>https://lovable.dev/blog/salesforce-partnership</link>
-      <description>Lovable now works with Salesforce so the apps and agents your team builds run wherever your team already works: Headless 360, Slack, and installable agents.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/salesforce-partnership</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable acquires Sutro to make software easier to explain and easier to trust</title>
-      <link>https://lovable.dev/blog/lovable-acquires-sutro-to-make-software-easier-to-explain-and-easier-to-trust</link>
-      <description>Lovable has acquired Sutro. Founder Tomas Halgas and three Sutro engineers join Lovable to make how software works understandable to the people building with it.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/lovable-acquires-sutro-to-make-software-easier-to-explain-and-easier-to-trust</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable is a founding member of the Blueprint Alliance</title>
-      <link>https://lovable.dev/blog/lovable-founding-member-blueprint-alliance</link>
-      <description>Lovable joins AWS, CrowdStrike, Databricks, Docker, Google Cloud, Okta, Proofpoint, Salesforce, ServiceNow, Wiz, and Zscaler as a founding member of the Blueprint Alliance.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/lovable-founding-member-blueprint-alliance</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>You can now chat with Lovable for free</title>
-      <link>https://lovable.dev/blog/chat-for-free</link>
-      <description>You can now chat with Lovable for free. Ask it which idea is worth building. Have it turn customer feedback into a plan. Put it to work on an app you’ve already launched.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/chat-for-free</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable + Microsoft: Run Apps in Your Own Tenant</title>
-      <link>https://lovable.dev/blog/microsoft-partnership</link>
-      <description>Lovable now works with Microsoft so the apps your team builds run inside your company</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/microsoft-partnership</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102989 in TanStack Start: what we found and what we did to protect your apps</title>
-      <link>https://lovable.dev/blog/how-lovable-protects-your-app-from-a-tanstack-start-vulnerability</link>
-      <description>Our security team found a vulnerability (CVE-2026-102989) in TanStack Start, reported it to the maintainers, and protected hosted apps with firewall rules while a fix was prepared. Here is what it means for your app.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/how-lovable-protects-your-app-from-a-tanstack-start-vulnerability</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EU inference: control where AI processes your requests</title>
-      <link>https://lovable.dev/blog/eu-inference</link>
-      <description>Enterprise teams can route supported AI model requests to European endpoints, both while building in Lovable and in the AI features of their published apps.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/eu-inference</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Deploy your Lovable apps in your own AWS account</title>
-      <link>https://lovable.dev/blog/deploy-on-aws</link>
-      <description>Your teams keep building with Lovable. The apps they create, and the data behind them, can now run inside your own AWS account. Available in private preview for Enterprise customers.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/deploy-on-aws</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Deploy on Azure: keep your Lovable apps in your own subscription</title>
-      <link>https://lovable.dev/blog/deploy-on-azure</link>
-      <description>Deploy on Azure is now in private preview, so your apps and their data can run in your own Azure subscription. Here</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/deploy-on-azure</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The AI you already use, now powering the apps you create</title>
-      <link>https://lovable.dev/blog/ai-models-and-tools-in-lovable</link>
-      <description>GPT-Live, the latest Claude models, Gemini 4 Argon, Gemini Omni, Lyria, Perplexity, Firecrawl, Parallel and Jev are now in Lovable. Describe what you want to build and add voice, reasoning, video, music and live web research to your app.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/ai-models-and-tools-in-lovable</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Enterprise features October roundup</title>
-      <link>https://lovable.dev/blog/enterprise-features-october-roundup</link>
-      <description>Enterprise features October roundup</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/enterprise-features-october-roundup</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Your workspace has undead apps</title>
-      <link>https://lovable.dev/blog/your-workspace-has-undead-apps</link>
-      <description>Forgotten projects can stay published, connected to data, and unowned. This Halloween, hunt them down in our free game, and see how Enterprise admins can clean up abandoned projects automatically.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/your-workspace-has-undead-apps</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 05:43:21 +0000</lastBuildDate>
     <item>
       <title>The Radish AI team joins Lovable to scale agentic capabilities for businesses</title>
       <link>https://lovable.dev/blog/radish-ai-team-joins-lovable</link>
@@ -218,6 +106,118 @@
       <description>How we replaced frontend Firestore listeners with a Go and NATS realtime service, with reactive authorization, server-shaped payloads, and 2.06 million live subscriptions.</description>
       <guid isPermaLink="true">https://lovable.dev/blog/lovable-realtime-service</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Branch Switching, Hot Projects, and Reliability Improvements</title>
+      <link>https://lovable.dev/blog/2025-01-13-branch-switching-hot-projects-and-reliability-improvements</link>
+      <description>Branch Switching, Hot Projects, and Reliability Improvements</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/2025-01-13-branch-switching-hot-projects-and-reliability-improvements</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Better Version Management and Speed Enhancements</title>
+      <link>https://lovable.dev/blog/2025-01-13-better-version-management-and-speed-enhancements</link>
+      <description>Better Version Management and Speed Enhancements</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/2025-01-13-better-version-management-and-speed-enhancements</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Targeted Edits, Supabase Integration Improvements, and Pricing Updates</title>
+      <link>https://lovable.dev/blog/2025-01-13-targeted-edits-supabase-integration-improvements-and-pricing-updates</link>
+      <description>Targeted Edits, Supabase Integration Improvements, and Pricing Updates</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/2025-01-13-targeted-edits-supabase-integration-improvements-and-pricing-updates</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kickstart Your Builds with Templates, Feedback Portal, and More</title>
+      <link>https://lovable.dev/blog/2025-01-13-kickstart-your-builds-with-templates-feedback-portal-and-more</link>
+      <description>Kickstart Your Builds with Templates, Feedback Portal, and More</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/2025-01-13-kickstart-your-builds-with-templates-feedback-portal-and-more</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Streamlined Supabase Keys Management, Flexible Plans, and New Integrations</title>
+      <link>https://lovable.dev/blog/2025-01-13-streamlined-supabase-keys-management-flexible-plans-and-new-integrations</link>
+      <description>Streamlined Supabase Keys Management, Flexible Plans, and New Integrations</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/2025-01-13-streamlined-supabase-keys-management-flexible-plans-and-new-integrations</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Announcing Lovable Launched</title>
+      <link>https://lovable.dev/blog/2025-01-30-how-to-launch-and-get-traffic-to-an-app-built-with-lovable</link>
+      <description>Learn how to launch and drive traffic to your Lovable app through Lovable Launched, Social Media, Product Hunt, and more.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/2025-01-30-how-to-launch-and-get-traffic-to-an-app-built-with-lovable</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Lovable’s Supabase Integration 2.0</title>
+      <link>https://lovable.dev/blog/lovable-supabase-integration-second-version</link>
+      <description>Smoother Supabase development with Lovable’s enhanced integration, featuring automated edge function log reading, customizable user flows, and robust support for new capabilities.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/lovable-supabase-integration-second-version</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Visual Edits</title>
+      <link>https://lovable.dev/blog/introducing-visual-edits</link>
+      <description>Gain a Figma-like editing experience in Lovable, allowing instant tweaks to sizes, colors, and elements without prompting the AI.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/introducing-visual-edits</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Versioning 2.0 to Lovable</title>
+      <link>https://lovable.dev/blog/versioning-with-lovable-two-point-zero</link>
+      <description>Restore to earlier versions of your app more easily by using bookmarks and our improved history view.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/versioning-with-lovable-two-point-zero</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Versioning, Dev Mode &amp; Lovable Livestream with Clerk</title>
+      <link>https://lovable.dev/blog/versioning-dev-mode</link>
+      <description>Versioning, Dev Mode &amp; Lovable Livestream with Clerk</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/versioning-dev-mode</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Agent Mode (Beta): enabling Lovable to think, plan, and take actions autonomously</title>
+      <link>https://lovable.dev/blog/agent-mode-beta</link>
+      <description>Introducing Agent Mode (Beta): enabling Lovable to think, plan, and take actions autonomously</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/agent-mode-beta</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lovable Raises $200M, Valued at $1.8B, Just Eight Months After Launch</title>
+      <link>https://lovable.dev/blog/200m-series-a-fundraise</link>
+      <description>Lovable Raises $200M, Valued at $1.8B, Just Eight Months After Launch</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/200m-series-a-fundraise</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>$100M ARR &amp; Lovable Agent</title>
+      <link>https://lovable.dev/blog/agent</link>
+      <description>$100M ARR &amp; Lovable Agent</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/agent</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lovable Goes Back to School</title>
+      <link>https://lovable.dev/blog/back-to-school-discount</link>
+      <description>Lovable Goes Back to School</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/back-to-school-discount</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Lovable File Uploads</title>
+      <link>https://lovable.dev/blog/lovable-file-uploads</link>
+      <description>Drop files directly into Lovable and turn them into apps and websites.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/lovable-file-uploads</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Lovable Cloud and AI</title>
+      <link>https://lovable.dev/blog/lovable-cloud</link>
+      <description>Lovable Cloud is a built-in backend for Lovable apps. With it you can build apps that save your data, let users sign up and log in, and connect safely with other services just by telling Lovable what you want done. No external dashboards or configuration screens. Everything just works, right within your Lovable project.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/lovable-cloud</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

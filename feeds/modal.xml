@@ -8,27 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:59:34 +0000</lastBuildDate>
-    <item>
-      <title>Powering 800B tokens of synthetic data generation in just 14 days with Modal</title>
-      <link>https://modal.com/blog/datology-synthetic-data-generation</link>
-      <description>Datology, a data curation platform, used Modal to generate 800B tokens of synthetic data with over two dozen models.</description>
-      <guid isPermaLink="true">https://modal.com/blog/datology-synthetic-data-generation</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reprogramming kernels for Rubin</title>
-      <link>https://modal.com/blog/reprogramming-rubin</link>
-      <description>Rubin is here. Read what we learned optimizing LLM inference on it.</description>
-      <guid isPermaLink="true">https://modal.com/blog/reprogramming-rubin</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 05:45:14 +0000</lastBuildDate>
     <item>
       <title>Any Image, Any GPU, One Command</title>
       <link>https://modal.com/blog/any-image-any-gpu</link>
       <description>Deploy any OCI container image as a Modal Server, on any GPU, with a single CLI command and no Modal SDK in the container.</description>
       <guid isPermaLink="true">https://modal.com/blog/any-image-any-gpu</guid>
       <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Sandboxes: a window into the software that powers the world</title>
+      <link>https://modal.com/blog/windows-sandboxes-available-beta</link>
+      <description>Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in public Beta.</description>
+      <guid isPermaLink="true">https://modal.com/blog/windows-sandboxes-available-beta</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,27 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:38:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:02:06 +0000</lastBuildDate>
     <item>
       <title>Introducing ElevenAI: Building For The Hybrid Workforce</title>
       <link>https://elevenlabs.io/blog/elevenai</link>
       <description>Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.</description>
       <guid isPermaLink="true">https://elevenlabs.io/blog/elevenai</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI Agents For Government: ElevenLabs For Government</title>
-      <link>https://elevenlabs.io/blog/introducing-elevenlabs-for-government</link>
-      <description>Discover ElevenLabs for Government, voice and chat agents that give residents 24/7 multilingual support, from benefits and permits to crisis hotlines.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenlabs-for-government</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ElevenLabs CLI V1: Agents As Code, Entire API In Terminal</title>
-      <link>https://elevenlabs.io/blog/elevenlabs-cli-v1</link>
-      <description>ElevenLabs CLI v1 brings the entire API into the terminal, designed agent-first: skills, structured JSON, and dry runs for every operation.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/elevenlabs-cli-v1</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

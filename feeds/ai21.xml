@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:02:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:52:25 +0000</lastBuildDate>
     <item>
-      <title>Hardening NVIDIA Nemotron Against Over-Reliance Risks</title>
-      <link>https://www.ai21.com/blog/hardening-nvidia-nemotron-against-over-reliance-risks</link>
-      <description>Post-trained NVIDIA Nemotron 3.5 Super VL improved from 28.7% to 72.3% on HumanAgencyBench, surpassing GPT-6.1 Sol and Claude Opus 5.5.</description>
-      <guid isPermaLink="true">https://www.ai21.com/blog/hardening-nvidia-nemotron-against-over-reliance-risks</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
+      <title>Announcing the AI21 Platform for frontier-level specialized intelligence</title>
+      <link>https://www.ai21.com/blog/ai21-post-training-platform</link>
+      <description>Announcing the AI21 Platform for frontier-level specialized intelligence</description>
+      <guid isPermaLink="true">https://www.ai21.com/blog/ai21-post-training-platform</guid>
+      <pubDate>Wed, 16 Dec 2026 10:24:18 +0000</pubDate>
     </item>
   </channel>
 </rss>

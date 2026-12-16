@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:13:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:03:18 +0000</lastBuildDate>
     <item>
       <title>Any Image, Any GPU, One Command</title>
       <link>https://modal.com/blog/any-image-any-gpu</link>
@@ -29,6 +29,13 @@
       <description>Frontier science deserves frontier infrastructure.</description>
       <guid isPermaLink="true">https://modal.com/blog/modal-for-life-sciences-grant-program</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How agent harnesses reduce political censorship in open</title>
+      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
+      <description>We tested how agent harnesses and post-training change the way open-weight models answer politically sensitive questions.</description>
+      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

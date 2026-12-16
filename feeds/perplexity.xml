@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:06:33 +0000</lastBuildDate>
     <item>
       <title>Introducing the browser in the Agent API</title>
       <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
@@ -36,6 +36,34 @@
       <description>Learn what MCP elicitation is, how form and URL modes work, key use cases, and mandatory rules for servers and clients.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/mcp-elicitation</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collaboration beats routing</title>
+      <link>https://www.perplexity.ai/hub/blog/collaboration-beats-routing</link>
+      <description>On agentic tasks, a strong model that delegates to an efficient partner can score higher at lower cost than a router choosing between the same two models.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/collaboration-beats-routing</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Perplexity Guardian 1 Decider for cybersecurity</title>
+      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
+      <description>How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Perplexity integrates with CrowdStrike Falcon</title>
+      <link>https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</link>
+      <description>Run a CrowdStrike Falcon sensor in Perplexity Computer sandboxes and review agent sessions in your Falcon console.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Context poisoning: why AI chats go wrong and how to recover</title>
+      <link>https://www.perplexity.ai/hub/blog/context-poisoning</link>
+      <description>Learn what context poisoning is, how wrong details spread in AI chats, and how to spot, fix, and prevent it.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/context-poisoning</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

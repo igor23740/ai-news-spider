@@ -8,33 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:06:00 +0000</lastBuildDate>
     <item>
-      <title>Introducing ElevenAI: Building For The Hybrid Workforce</title>
-      <link>https://elevenlabs.io/blog/elevenai</link>
-      <description>Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/elevenai</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.</title>
+      <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
+      <description>Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/eleven-dubbing-v2-5</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing The Eleven Album: A Landmark Musical Release</title>
-      <link>https://elevenlabs.io/blog/introducing-the-eleven-album</link>
-      <description>Created in collaboration with world-class artists and Eleven Music, our model for generating fully original, studio-quality compositions.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-the-eleven-album</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ElevenMusic: Discover, Remix, Create, And Earn From Music</title>
-      <link>https://elevenlabs.io/blog/introducing-elevenmusic</link>
-      <description>The AI-powered platform for music discovery and creation, built on top of the ElevenLabs fully licensed music model.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenmusic</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Flows Agent In ElevenCreative</title>
-      <link>https://elevenlabs.io/blog/introducing-flows-agent</link>
-      <description>Build and refine audio and video workflows with natural language. Flows Agent turns a text prompt into a working pipeline you can iterate on.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-flows-agent</guid>
+      <title>Revolut Selects ElevenLabs Agents To Bolster Customer Support</title>
+      <link>https://elevenlabs.io/blog/revolut</link>
+      <description>Reducing time to ticket resolution by 8x with multilingual conversational agents.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/revolut</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

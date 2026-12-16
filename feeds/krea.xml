@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:54:00 +0000</lastBuildDate>
-    <item>
-      <title>Making Diffusion Go Faster</title>
-      <link>https://www.krea.ai/blog/making-diffusion-go-faster</link>
-      <description>How we serve Krea 3 at 5–6 seconds of denoising for a 2K edit on B300s: rowwise NVFP4 GEMMs, fused CuTe DSL kernels, allgather sequence parallelism, CFG skipping, and timestep caching.</description>
-      <guid isPermaLink="true">https://www.krea.ai/blog/making-diffusion-go-faster</guid>
-      <pubDate>Wed, 09 Dec 2026 06:15:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 07:09:32 +0000</lastBuildDate>
     <item>
       <title>Touch: How to Make a 3D Film with GPT 6.3 Astra</title>
       <link>https://www.krea.ai/blog/touch</link>

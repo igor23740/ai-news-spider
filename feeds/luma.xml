@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:36:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:48:22 +0000</lastBuildDate>
     <item>
       <title>Best AI Product Video Generators for Creative Teams</title>
       <link>https://lumalabs.ai/news/ai-product-video-generators-creative-teams</link>
@@ -120,6 +120,13 @@
       <description>AI can now produce 20 versions of a concept in an afternoon. See how the creative leader</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/role-of-the-creative-leader</guid>
       <pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Luma Agents keep a character consistent across a full creative project</title>
+      <link>https://lumalabs.ai/news/how-luma-agents-keep-a-character-consistent</link>
+      <description>One of Luma’s enterprise customers reported a mismatch while creating a character sheet: the face in a generated portrait didn’t match the face in a full-body image.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/how-luma-agents-keep-a-character-consistent</guid>
+      <pubDate>Thu, 17 Dec 2026 03:02:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

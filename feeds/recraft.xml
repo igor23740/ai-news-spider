@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:45:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:22:35 +0000</lastBuildDate>
     <item>
       <title>Business Card Size: Dimensions in Inches, mm, and Pixels</title>
       <link>https://www.recraft.ai/blog/business-card-size</link>
@@ -17,11 +17,25 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Kling 4.5 Preview in Recraft: What's New and How to Use It</title>
+      <link>https://www.recraft.ai/blog/kling-4-5-preview</link>
+      <description>Kling 4.5 Preview in Recraft: What's New and How to Use It</description>
+      <guid isPermaLink="true">https://www.recraft.ai/blog/kling-4-5-preview</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pixverse V7 in Recraft: What's New and How to Use It</title>
+      <link>https://www.recraft.ai/blog/pixverse-v7</link>
+      <description>Pixverse V7 in Recraft: What's New and How to Use It</description>
+      <guid isPermaLink="true">https://www.recraft.ai/blog/pixverse-v7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Best AI Image Generators in 2026, Tested on Design Work</title>
       <link>https://www.recraft.ai/blog/best-ai-image-generators</link>
       <description>Best AI Image Generators in 2026, Tested on Design Work</description>
       <guid isPermaLink="true">https://www.recraft.ai/blog/best-ai-image-generators</guid>
-      <pubDate>Thu, 17 Dec 2026 08:44:11 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 15:20:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

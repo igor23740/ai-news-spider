@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:06:33 +0000</lastBuildDate>
-    <item>
-      <title>Introducing the browser in the Agent API</title>
-      <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
-      <description>Agents in the Agent API can now use a Chromium browser to reach pages that search and fetch can</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Are MCP Resources? Components, Types &amp; Methods</title>
-      <link>https://www.perplexity.ai/hub/blog/mcp-resources</link>
-      <description>Learn what MCP resources are, how they differ from tools and prompts, their protocol methods, and when to use them.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/mcp-resources</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 15:19:43 +0000</lastBuildDate>
     <item>
       <title>What Is Tokenmaxxing, and Does It Have Business Value?</title>
       <link>https://www.perplexity.ai/hub/blog/tokenmaxxing</link>
@@ -43,13 +29,6 @@
       <description>On agentic tasks, a strong model that delegates to an efficient partner can score higher at lower cost than a router choosing between the same two models.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/collaboration-beats-routing</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Perplexity Guardian 1 Decider for cybersecurity</title>
-      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
-      <description>How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Perplexity integrates with CrowdStrike Falcon</title>

@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:20:14 +0000</lastBuildDate>
-    <item>
-      <title>Capgemini: Anthropic and OpenAI push frontier AI into cyber defence</title>
-      <link>https://www.artificialintelligence-news.com/news/capgemini-anthropic-openai-frontier-ai-cyber-defence</link>
-      <description>Research from Capgemini highlights how organisations like Anthropic and OpenAI are putting frontier AI models into defensive cybersecurity work.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/capgemini-anthropic-openai-frontier-ai-cyber-defence</guid>
-      <pubDate>Thu, 10 Dec 2026 12:01:58 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 15:32:11 +0000</lastBuildDate>
     <item>
       <title>Losing US sponsorship? The UK visa for AI talent that needs no employer</title>
       <link>https://www.artificialintelligence-news.com/news/losing-us-sponsorship-the-uk-visa-for-ai-talent-needs-no-employer</link>
@@ -64,6 +57,13 @@
       <description>NVIDIA has released Nemotron 3.5 Decision, an open 8B model that picks options for each agent step.</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents</guid>
       <pubDate>Tue, 15 Dec 2026 16:55:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>SOC 2 draft brings AI governance into enterprise security audits</title>
+      <link>https://www.artificialintelligence-news.com/news/soc-2-draft-ai-governance-security-audits</link>
+      <description>SOC 2 draft brings AI governance into enterprise security audits</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/soc-2-draft-ai-governance-security-audits</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

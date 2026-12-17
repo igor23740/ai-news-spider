@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:43:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:19:19 +0000</lastBuildDate>
     <item>
       <title>Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.</title>
       <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
       <description>Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.</description>
       <guid isPermaLink="true">https://elevenlabs.io/blog/eleven-dubbing-v2-5</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ElevenLabs — Introducing ElevenLabs Image &amp; Video</title>
+      <link>https://elevenlabs.io/blog/introducing-elevenlabs-image-and-video</link>
+      <description>The best audio, image, and video models. Use Veo, Sora, Kling, Wan, Seedance for visuals, then combine with voices, music, and SFX from ElevenLabs.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenlabs-image-and-video</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

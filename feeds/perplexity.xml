@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:19:43 +0000</lastBuildDate>
-    <item>
-      <title>What Is Tokenmaxxing, and Does It Have Business Value?</title>
-      <link>https://www.perplexity.ai/hub/blog/tokenmaxxing</link>
-      <description>Learn what tokenmaxxing is, why companies abandoned AI usage leaderboards, and how value-oriented AI delivers real ROI.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/tokenmaxxing</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 19:15:34 +0000</lastBuildDate>
     <item>
       <title>MCP Elicitation: Definition, How It Works, and Examples</title>
       <link>https://www.perplexity.ai/hub/blog/mcp-elicitation</link>
@@ -43,6 +36,34 @@
       <description>Learn what context poisoning is, how wrong details spread in AI chats, and how to spot, fix, and prevent it.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/context-poisoning</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Perplexity Guardian 1 Decider for cybersecurity</title>
+      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
+      <description>How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A software factory explained: costs, components, examples</title>
+      <link>https://www.perplexity.ai/hub/blog/software-factory</link>
+      <description>Learn what a software factory is, its six core components, real costs, and how Shopify, Stripe, and Spotify run them.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/software-factory</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The emerging computer architecture of intelligence</title>
+      <link>https://www.perplexity.ai/hub/blog/intelligence-architecture</link>
+      <description>How we rearchitected the Perplexity Harness with RISC toolsets, Code Mode, and hierarchical memory for agents.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/intelligence-architecture</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Perplexity for Engineering</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
+      <description>A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

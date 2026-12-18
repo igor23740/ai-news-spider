@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:45:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:14:51 +0000</lastBuildDate>
     <item>
       <title>MCP Elicitation: Definition, How It Works, and Examples</title>
       <link>https://www.perplexity.ai/hub/blog/mcp-elicitation</link>
@@ -52,10 +52,10 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The emerging computer architecture of intelligence</title>
-      <link>https://www.perplexity.ai/hub/blog/intelligence-architecture</link>
-      <description>How we rearchitected the Perplexity Harness with RISC toolsets, Code Mode, and hierarchical memory for agents.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/intelligence-architecture</guid>
+      <title>Introducing Perplexity for Engineering</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
+      <description>A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

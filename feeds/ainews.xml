@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:59:03 +0000</lastBuildDate>
-    <item>
-      <title>Abliterated inference platform serves vetted security teams</title>
-      <link>https://www.artificialintelligence-news.com/news/abliterated-inference-platform-serves-vetted-security-teams</link>
-      <description>The launch combines local investigation tools with open-weight models that General Compute says no longer produce false safety refusals.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/abliterated-inference-platform-serves-vetted-security-teams</guid>
-      <pubDate>Fri, 11 Dec 2026 14:09:09 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 15:28:29 +0000</lastBuildDate>
     <item>
       <title>Fulcra’s new ChatGPT plugin lets ChatGPT users connect with the AI agents and AI tools that their friends and coworkers use</title>
       <link>https://www.artificialintelligence-news.com/news/fulcra-new-chatgpt-plugin-users-connect-ai-agents-tools-friends-coworkers-use</link>
@@ -50,6 +43,13 @@
       <description>SOC 2 draft brings AI governance into enterprise security audits</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/soc-2-draft-ai-governance-security-audits</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Google is using AI to cut traffic stops</title>
+      <link>https://www.artificialintelligence-news.com/news/how-google-is-using-ai-to-cut-traffic-stops</link>
+      <description>Google Research says its Green Light project has curbed congestion and emissions in cities worldwide since launching in 2021.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/how-google-is-using-ai-to-cut-traffic-stops</guid>
+      <pubDate>Fri, 18 Dec 2026 14:33:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

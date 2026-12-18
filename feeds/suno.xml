@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:29:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:28:22 +0000</lastBuildDate>
     <item>
       <title>v6.1 and v6.1-wild: crisper vocals and more control</title>
       <link>https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration</link>
@@ -22,6 +22,13 @@
       <description>Spin is a new way to create on Suno that lets you shape your song in real time.</description>
       <guid isPermaLink="true">https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno</guid>
       <pubDate>Thu, 17 Dec 2026 21:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A look back at the Spark program</title>
+      <link>https://suno.com/blog/a-look-back-at-the-spark-program</link>
+      <description>An early look at how Spark’s class of 79 artists is releasing new music, growing audiences and connecting with fans.</description>
+      <guid isPermaLink="true">https://suno.com/blog/a-look-back-at-the-spark-program</guid>
+      <pubDate>Fri, 18 Dec 2026 20:57:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:14:51 +0000</lastBuildDate>
-    <item>
-      <title>MCP Elicitation: Definition, How It Works, and Examples</title>
-      <link>https://www.perplexity.ai/hub/blog/mcp-elicitation</link>
-      <description>Learn what MCP elicitation is, how form and URL modes work, key use cases, and mandatory rules for servers and clients.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/mcp-elicitation</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 19:13:13 +0000</lastBuildDate>
     <item>
       <title>Collaboration beats routing</title>
       <link>https://www.perplexity.ai/hub/blog/collaboration-beats-routing</link>
@@ -52,11 +45,32 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>The emerging computer architecture of intelligence</title>
+      <link>https://www.perplexity.ai/hub/blog/intelligence-architecture</link>
+      <description>How we rearchitected the Perplexity Harness with RISC toolsets, Code Mode, and hierarchical memory for agents.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/intelligence-architecture</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing Perplexity for Engineering</title>
       <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
       <description>A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>11 Best Search APIs For AI Agents: Features and Pricing</title>
+      <link>https://www.perplexity.ai/hub/blog/best-search-api</link>
+      <description>Compare the 11 best search APIs for AI agents by features, return formats, MCP support, and pricing.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/best-search-api</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Engineering Teammates take on everyday work</title>
+      <link>https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work</link>
+      <description>Pre-built Teammates review pull requests, watch production, and prepare tested fixes in a team</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

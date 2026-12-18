@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:22:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:21:00 +0000</lastBuildDate>
     <item>
       <title>The Role of the Creative Leader in 2027</title>
       <link>https://lumalabs.ai/news/role-of-the-creative-leader</link>
@@ -29,6 +29,41 @@
       <description>Explore the best enterprise AI platforms for creative teams, comparing features, workflows, and production capabilities to move beyond pilots and deliver campaigns at scale.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/enterprise-ai-platforms-creative-teams</guid>
       <pubDate>Fri, 18 Dec 2026 14:18:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Free Image to Video AI Generators: What Each Free Plan Actually Gives You</title>
+      <link>https://lumalabs.ai/news/free-image-video-ai-generators</link>
+      <description>Compare 10 free image-to-video AI generators, including credits, watermarks, resolution, and commercial rights, to find the right tool for your creative workflow.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/free-image-video-ai-generators</guid>
+      <pubDate>Fri, 18 Dec 2026 14:45:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Free AI Video Editors: Tools That Edit Footage Without a Paywall</title>
+      <link>https://lumalabs.ai/news/free-ai-video-editors</link>
+      <description>Compare 11 free AI video editors by export quality, watermarks, AI features, and editing limits to find the right tools for professional video production.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/free-ai-video-editors</guid>
+      <pubDate>Fri, 18 Dec 2026 15:58:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Video Resizers for Ads: Fit One Video to Every Placement</title>
+      <link>https://lumalabs.ai/news/ai-video-resizers-ads</link>
+      <description>Compare 10 AI video resizers for ads across aspect ratios, smart reframing, and generative expansion to adapt campaigns for every platform without starting over.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-video-resizers-ads</guid>
+      <pubDate>Fri, 18 Dec 2026 16:12:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Dynamic Creative Optimization (DCO) Platforms</title>
+      <link>https://lumalabs.ai/news/dynamic-creative-optimization-platforms</link>
+      <description>Compare the best DCO platforms for automated ad personalization, creative testing, and campaign optimization, plus tools to scale variations across markets.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/dynamic-creative-optimization-platforms</guid>
+      <pubDate>Fri, 18 Dec 2026 16:53:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Pollo AI Alternatives: Model Aggregators Compared</title>
+      <link>https://lumalabs.ai/news/pollo-ai-alternatives</link>
+      <description>Compare the best Pollo AI alternatives, from model aggregators to creative workspaces, for AI video generation, brand consistency, editing, and campaign production.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/pollo-ai-alternatives</guid>
+      <pubDate>Fri, 18 Dec 2026 17:38:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

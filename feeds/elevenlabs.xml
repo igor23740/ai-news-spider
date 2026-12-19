@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:42:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:15:59 +0000</lastBuildDate>
     <item>
       <title>Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.</title>
       <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
@@ -17,10 +17,17 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Ads Engine: Localize Ads Across 50+ Languages</title>
-      <link>https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative</link>
-      <description>Ads Engine connects to your ad accounts, localizes creatives across 50+ languages, and pushes finished ads back to your platform.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative</guid>
+      <title>Introducing The Eleven Album: A Landmark Musical Release</title>
+      <link>https://elevenlabs.io/blog/introducing-the-eleven-album</link>
+      <description>Created in collaboration with world-class artists and Eleven Music, our model for generating fully original, studio-quality compositions.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-the-eleven-album</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Music V2, Our Groundbreaking New Music Model</title>
+      <link>https://elevenlabs.io/blog/introducing-music-v2</link>
+      <description>Better vocals, instrumentation, and arrangement across every genre, improved multilingual support plus capabilities that weren</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-music-v2</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

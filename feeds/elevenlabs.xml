@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:45:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:45:10 +0000</lastBuildDate>
     <item>
       <title>Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.</title>
       <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
       <description>Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.</description>
       <guid isPermaLink="true">https://elevenlabs.io/blog/eleven-dubbing-v2-5</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Ads Engine: Localize Ads Across 50+ Languages</title>
+      <link>https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative</link>
+      <description>Ads Engine connects to your ad accounts, localizes creatives across 50+ languages, and pushes finished ads back to your platform.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

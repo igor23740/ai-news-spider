@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:45:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:46:05 +0000</lastBuildDate>
     <item>
       <title>Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.</title>
       <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
@@ -17,10 +17,10 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Ads Engine: Localize Ads Across 50+ Languages</title>
-      <link>https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative</link>
-      <description>Ads Engine connects to your ad accounts, localizes creatives across 50+ languages, and pushes finished ads back to your platform.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative</guid>
+      <title>Revolut Selects ElevenLabs Agents To Bolster Customer Support</title>
+      <link>https://elevenlabs.io/blog/revolut</link>
+      <description>Reducing time to ticket resolution by 8x with multilingual conversational agents.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/revolut</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:46:35 +0000</lastBuildDate>
-    <item>
-      <title>Collaboration beats routing</title>
-      <link>https://www.perplexity.ai/hub/blog/collaboration-beats-routing</link>
-      <description>On agentic tasks, a strong model that delegates to an efficient partner can score higher at lower cost than a router choosing between the same two models.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/collaboration-beats-routing</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 09:21:42 +0000</lastBuildDate>
     <item>
       <title>Perplexity integrates with CrowdStrike Falcon</title>
       <link>https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</link>

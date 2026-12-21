@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:48:55 +0000</lastBuildDate>
-    <item>
-      <title>Kling 4.5 Preview in Recraft: What's New and How to Use It</title>
-      <link>https://www.recraft.ai/blog/kling-4-5-preview</link>
-      <description>Kling 4.5 Preview in Recraft: What's New and How to Use It</description>
-      <guid isPermaLink="true">https://www.recraft.ai/blog/kling-4-5-preview</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 09:23:41 +0000</lastBuildDate>
     <item>
       <title>Pixverse V7 in Recraft: What's New and How to Use It</title>
       <link>https://www.recraft.ai/blog/pixverse-v7</link>
@@ -35,7 +28,7 @@
       <link>https://www.recraft.ai/blog/best-ai-image-generators</link>
       <description>Best AI Image Generators in 2026, Tested on Design Work</description>
       <guid isPermaLink="true">https://www.recraft.ai/blog/best-ai-image-generators</guid>
-      <pubDate>Sun, 20 Dec 2026 23:47:51 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:22:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

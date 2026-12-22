@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:32:53 +0000</lastBuildDate>
-    <item>
-      <title>Can AI forecast esports? What a League of Legends rating model gets right</title>
-      <link>https://www.artificialintelligence-news.com/news/can-ai-forecast-esports-what-a-league-of-legends-rating-model-gets-right</link>
-      <description>Esports produces exactly the kind of data that machine learning thrives on: thousands of professional games every season, each with a clear result.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/can-ai-forecast-esports-what-a-league-of-legends-rating-model-gets-right</guid>
-      <pubDate>Mon, 14 Dec 2026 16:59:23 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 02:29:19 +0000</lastBuildDate>
     <item>
       <title>Huawei brings AI agents to cybersecurity operations in the Middle East</title>
       <link>https://www.artificialintelligence-news.com/news/huawei-ai-agents-cybersecurity-middle-east</link>
@@ -50,6 +43,27 @@
       <description>A user can now ask a question in everyday language and receive an explanation that draws on multiple topics or sources.</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/ai-search-and-crypto-how-llms-are-changing-information-discovery</guid>
       <pubDate>Fri, 18 Dec 2026 17:17:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Japan Airlines tests AI chatbot to handle investor enquiries</title>
+      <link>https://www.artificialintelligence-news.com/news/japan-airlines-ai-chatbot-investor-enquiries</link>
+      <description>Japan Airlines expands its AI chatbot trial to handle investor enquiries, testing response accuracy and access to financial information.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/japan-airlines-ai-chatbot-investor-enquiries</guid>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chipotle AI tool guides kitchen prep across the US ahead of 2027 plan</title>
+      <link>https://www.artificialintelligence-news.com/news/chipotle-ai-tool-guides-kitchen-prep-across-the-us-ahead-of-2027-plan</link>
+      <description>The Chipotle AI tool Cook to Needs now guides kitchen prep across the US, ahead of its 2027 plan. Here is how it works and what the pilot showed.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/chipotle-ai-tool-guides-kitchen-prep-across-the-us-ahead-of-2027-plan</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI Voyager puts GPT</title>
+      <link>https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design</link>
+      <description>OpenAI has launched Voyager, a program giving companies and researchers access to new models, starting with GPT-Ada for chip design work.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design</guid>
+      <pubDate>Mon, 21 Dec 2026 15:53:50 +0000</pubDate>
     </item>
   </channel>
 </rss>

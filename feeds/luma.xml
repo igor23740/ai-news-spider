@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:38:22 +0000</lastBuildDate>
     <item>
       <title>The Role of the Creative Leader in 2027</title>
       <link>https://lumalabs.ai/news/role-of-the-creative-leader</link>
@@ -127,6 +127,20 @@
       <description>Introducing Luma Build: the app store for creatives</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/introducing-luma-build</guid>
       <pubDate>Mon, 21 Dec 2026 20:45:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Is AI Slop? How Brands Avoid It at Scale</title>
+      <link>https://lumalabs.ai/news/ai-slop</link>
+      <description>AI slop is generic, off-brand AI content. Learn what to evaluate before you trust AI creative at scale, and what on-brand output at volume really takes.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-slop</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Adoption Challenges: Closing the AI Enablement Gap</title>
+      <link>https://lumalabs.ai/news/ai-enablement-gap</link>
+      <description>Most AI adoption challenges after the pilot are about people and process, not tech. A train, embed, integrate, measure plan for enterprise creative teams.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-enablement-gap</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

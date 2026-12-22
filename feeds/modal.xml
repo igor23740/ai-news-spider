@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:12:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:43:38 +0000</lastBuildDate>
     <item>
       <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
       <link>https://modal.com/blog/inductive-fep-simulations-modal</link>

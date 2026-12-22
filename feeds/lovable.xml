@@ -8,146 +8,146 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:11:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:42:03 +0000</lastBuildDate>
     <item>
-      <title>Lovable + Salesforce: build the apps your team needs, where your team already works</title>
-      <link>https://lovable.dev/blog/salesforce-partnership</link>
-      <description>Lovable now works with Salesforce so the apps and agents your team builds run wherever your team already works: Headless 360, Slack, and installable agents.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/salesforce-partnership</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Reimagining Healthcare Innovation with NHS</title>
+      <link>https://lovable.dev/blog/reimagining-healthcare-innovation-nhs</link>
+      <description>Dive into the inspiring journey of Arun, an NHS pharmacist who overcame coding barriers to develop 20+ healthcare apps with Lovable, sparking hackathons and a wave of clinical innovation.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/reimagining-healthcare-innovation-nhs</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Lovable acquires Sutro to make software easier to explain and easier to trust</title>
-      <link>https://lovable.dev/blog/lovable-acquires-sutro-to-make-software-easier-to-explain-and-easier-to-trust</link>
-      <description>Lovable has acquired Sutro. Founder Tomas Halgas and three Sutro engineers join Lovable to make how software works understandable to the people building with it.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/lovable-acquires-sutro-to-make-software-easier-to-explain-and-easier-to-trust</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Rezaul Supercharged Lovable with Voice Input, Prompt Libraries, and More</title>
+      <link>https://lovable.dev/blog/supercharge-lovable-chrome-extension</link>
+      <description>Learn how network engineer and weekend developer Rezaul built a powerful Chrome extension—complete with voice input, prompt libraries, SEO tools, and more—that takes Lovable to the next level.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/supercharge-lovable-chrome-extension</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Lovable is a founding member of the Blueprint Alliance</title>
-      <link>https://lovable.dev/blog/lovable-founding-member-blueprint-alliance</link>
-      <description>Lovable joins AWS, CrowdStrike, Databricks, Docker, Google Cloud, Okta, Proofpoint, Salesforce, ServiceNow, Wiz, and Zscaler as a founding member of the Blueprint Alliance.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/lovable-founding-member-blueprint-alliance</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How One Recruiter Built an AI Hiring Platform with Lovable</title>
+      <link>https://lovable.dev/blog/ai-hiring-platform-recruiter</link>
+      <description>How a top recruiter used Lovable to build an AI-driven hiring platform, cutting development time from months to days and reshaping the future of hiring.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/ai-hiring-platform-recruiter</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>You can now chat with Lovable for free</title>
-      <link>https://lovable.dev/blog/chat-for-free</link>
-      <description>You can now chat with Lovable for free. Ask it which idea is worth building. Have it turn customer feedback into a plan. Put it to work on an app you’ve already launched.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/chat-for-free</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Mindaugas Built Backchannel with Lovable</title>
+      <link>https://lovable.dev/blog/from-recruitment-to-innovation-backchannel</link>
+      <description>How Mindaugas used Lovable to build Backchannel without coding experience, proving that AI-driven tools are reshaping education and product development.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/from-recruitment-to-innovation-backchannel</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Lovable + Microsoft: Run Apps in Your Own Tenant</title>
-      <link>https://lovable.dev/blog/microsoft-partnership</link>
-      <description>Lovable now works with Microsoft so the apps your team builds run inside your company</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/microsoft-partnership</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>From 3D Artist to AI Maker: How Zohar Vanunu Built a Full SaaS Platform with Lovable</title>
+      <link>https://lovable.dev/blog/zohar-vanunu-magican-ai-maker</link>
+      <description>Zohar Vanunu used Lovable to turn AI ideas into a real platform, a national course, and a new career.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/zohar-vanunu-magican-ai-maker</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>CVE-2026-102989 in TanStack Start: what we found and what we did to protect your apps</title>
-      <link>https://lovable.dev/blog/how-lovable-protects-your-app-from-a-tanstack-start-vulnerability</link>
-      <description>Our security team found a vulnerability (CVE-2026-102989) in TanStack Start, reported it to the maintainers, and protected hosted apps with firewall rules while a fix was prepared. Here is what it means for your app.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/how-lovable-protects-your-app-from-a-tanstack-start-vulnerability</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Lovable Empowered Grammy Nominated Music Producer and Filmmaker Mike Burns to Build an AI Filmmaking Studio Platform</title>
+      <link>https://lovable.dev/blog/mike-burns-ai-filmmaking-studio-platform</link>
+      <description>Grammy-nominated filmmaker Mike Burns used Lovable—without any coding experience—to build MVP, an AI-powered filmmaking studio that</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/mike-burns-ai-filmmaking-studio-platform</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>EU inference: control where AI processes your requests</title>
-      <link>https://lovable.dev/blog/eu-inference</link>
-      <description>Enterprise teams can route supported AI model requests to European endpoints, both while building in Lovable and in the AI features of their published apps.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/eu-inference</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>From command line to community impact: How Shalini Ananda built Fire Fairness with Lovable</title>
+      <link>https://lovable.dev/blog/from-command-line-to-community-impact</link>
+      <description>How Shalini Ananda created a fire equity engine to support victims of the 2025 Los Angeles wildfires by using Lovable.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/from-command-line-to-community-impact</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Deploy your Lovable apps in your own AWS account</title>
-      <link>https://lovable.dev/blog/deploy-on-aws</link>
-      <description>Your teams keep building with Lovable. The apps they create, and the data behind them, can now run inside your own AWS account. Available in private preview for Enterprise customers.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/deploy-on-aws</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Sabrine used Lovable to Fight Gender-Based Violence in Brazil</title>
+      <link>https://lovable.dev/blog/how-sabrine-matos-built-plinq</link>
+      <description>Sabrine Matos turned an urgent social issue facing women in Brazil into real-world impact by using Lovable. Without a technical background, she built Plinq — a women</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-sabrine-matos-built-plinq</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Deploy on Azure: keep your Lovable apps in your own subscription</title>
-      <link>https://lovable.dev/blog/deploy-on-azure</link>
-      <description>Deploy on Azure is now in private preview, so your apps and their data can run in your own Azure subscription. Here</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/deploy-on-azure</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Lumoo used Lovable to transform the fashion industry from the inside out</title>
+      <link>https://lovable.dev/blog/lumoo-ai-fashion-platform</link>
+      <description>Henrik Skagerlind Fasth and Peter Thörngren turned decades of fashion and retail experience into Lumoo, a centralized content creation platform transforming how fashion brands create, manage, and scale digital content.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/lumoo-ai-fashion-platform</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The AI you already use, now powering the apps you create</title>
-      <link>https://lovable.dev/blog/ai-models-and-tools-in-lovable</link>
-      <description>GPT-Live, the latest Claude models, Gemini 4 Argon, Gemini Omni, Lyria, Perplexity, Firecrawl, Parallel and Jev are now in Lovable. Describe what you want to build and add voice, reasoning, video, music and live web research to your app.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/ai-models-and-tools-in-lovable</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Thinkific uses Lovable to prototype the future</title>
+      <link>https://lovable.dev/blog/thinkific</link>
+      <description>Thinkific, an all-in-one knowledge commerce platform, was founded 13 years ago and has since expanded to a place where anyone can productize and sell their…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/thinkific</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Enterprise features October roundup</title>
-      <link>https://lovable.dev/blog/enterprise-features-october-roundup</link>
-      <description>Enterprise features October roundup</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/enterprise-features-october-roundup</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How AppDirect turned non-technical teams into builders with Lovable</title>
+      <link>https://lovable.dev/blog/appdirect</link>
+      <description>AppDirect is a B2B commerce platform serving millions of subscribers, and its teams are constantly looking for ways to move faster without piling work onto…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/appdirect</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Your workspace has undead apps</title>
-      <link>https://lovable.dev/blog/your-workspace-has-undead-apps</link>
-      <description>Forgotten projects can stay published, connected to data, and unowned. This Halloween, hunt them down in our free game, and see how Enterprise admins can clean up abandoned projects automatically.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/your-workspace-has-undead-apps</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Sentry uses Lovable to build what can’t be bought</title>
+      <link>https://lovable.dev/blog/sentry</link>
+      <description>Sentry, founded in 2012, is one of the most successful companies in dev tools. Like many companies that started with a product-led growth motion, Sentry has…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/sentry</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Radish AI team joins Lovable to scale agentic capabilities for businesses</title>
-      <link>https://lovable.dev/blog/radish-ai-team-joins-lovable</link>
-      <description>Lovable has acquired the team behind Radish AI, an agentic infrastructure platform. Its co-founders join our engineering team in London and Stockholm to build the agent capabilities and infrastructure behind Lovable.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/radish-ai-team-joins-lovable</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How n8n accelerates product development with Lovable</title>
+      <link>https://lovable.dev/blog/n8n</link>
+      <description>The team behind n8n, a visual builder for AI orchestration and process automation, is committed to shipping over perfectionism. “We default to building and…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/n8n</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Find it, fix it, ship it: building secure apps on Lovable</title>
-      <link>https://lovable.dev/blog/find-it-fix-it-ship-it</link>
-      <description>What Lovable handles, flags, and fixes to keep your app secure, and the one thing we still need you to do.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/find-it-fix-it-ship-it</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Delivery Hero Green-Lights Features 66% Faster with Lovable</title>
+      <link>https://lovable.dev/blog/deliveryhero</link>
+      <description>Delivery Hero is one of the largest food delivery companies in the world, partnering with over half a million restaurants in 70 countries, including Greece…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/deliveryhero</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Now you can explore any idea in parallel without touching what</title>
-      <link>https://lovable.dev/blog/introducing-drafts</link>
-      <description>Now you and your team can explore different versions of your project in parallel while keeping your live app unchanged.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/introducing-drafts</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How ElevenLabs Builds Mind-Blowing Demos with Lovable</title>
+      <link>https://lovable.dev/blog/elevenlabs</link>
+      <description>ElevenLabs is the leader in all things audio AI, drawing on the latest AI research to revolutionize everything from text to speech and conversational AI…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/elevenlabs</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Two years of Lovable: more people with ideas, more power to act on them</title>
-      <link>https://lovable.dev/blog/two-years-of-lovable</link>
-      <description>New research, customer stories, and perspectives on how people are creating businesses, changing companies, and shaping the future with Lovable.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/two-years-of-lovable</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>From Buy to Build: How eXp Realty cancelled millions in SaaS contracts for custom software built with Lovable</title>
+      <link>https://lovable.dev/blog/exprealty</link>
+      <description>eXp Realty is one of the largest real estate brokerages in the world, with more than 83,000 agents operating across dozens of countries, entirely without…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/exprealty</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Your ideas are in store at Lovable’s App Studio, opening soon in Atlanta</title>
-      <link>https://lovable.dev/blog/lovable-app-studio-atlanta</link>
-      <description>On December 2, Lovable App Studio opens for one day at Ponce City Market in Atlanta. Turn your idea into a working app with a Lovable expert, free and open to the public.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/lovable-app-studio-atlanta</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How a startup replaced a $40,000 Salesforce contract with a Lovable-built CRM</title>
+      <link>https://lovable.dev/blog/how-a-startup-replaced-a-salesforce-contract-with-a-lovable-built-crm</link>
+      <description>How a startup replaced a $40,000 Salesforce contract with a Lovable-built CRM</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-a-startup-replaced-a-salesforce-contract-with-a-lovable-built-crm</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>A redesigned Security view for your Lovable projects</title>
-      <link>https://lovable.dev/blog/redesigned-security-view</link>
-      <description>The Security view has a new design. See what Lovable has checked, start with the critical findings, and test each fix before you publish.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/redesigned-security-view</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Lovable built a product launch tracker</title>
+      <link>https://lovable.dev/blog/how-lovable-built-a-product-launch-tracker</link>
+      <description>For AI-native companies like Lovable, shipping velocity is fast. What used to be quarterly Tier 1 launches are now monthly. In between those, we have weekly…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-lovable-built-a-product-launch-tracker</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Lovable + Databricks: Build Apps on Governed Data</title>
-      <link>https://lovable.dev/blog/databricks-partnership</link>
-      <description>Lovable now works with Databricks so the apps your team builds run inside your Databricks workspace, under your Unity Catalog permissions.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/databricks-partnership</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Lovable built an industry intelligence tool</title>
+      <link>https://lovable.dev/blog/how-lovable-built-an-industry-intelligence-tool</link>
+      <description>Right now, everything feels a little faster than it used to. You’re on a call and a competitor comes up, one you barely knew existed but somehow has the same…</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-lovable-built-an-industry-intelligence-tool</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Lovable’s first tender offer: sharing the value our team has built</title>
-      <link>https://lovable.dev/blog/first-tender-offer</link>
-      <description>Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/first-tender-offer</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>How Nursa built a new product in 48 hours and changed how its entire company ships software</title>
+      <link>https://lovable.dev/blog/how-nursa-built-a-new-product-in-48-hours-and-changed-how-its-entire-company-ships-software</link>
+      <description>Nursa is a healthcare staffing marketplace connecting 5,000+ facilities to 500,000+ nurses. After VP of Product Nenad Ivanovic built a net-new enterprise product in a single weekend using Lovable, the CEO went all in: giving all 200+ employees access. Teams from finance to compliance are building with Lovable and Nursa is set to retire over 10 SaaS contracts.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-nursa-built-a-new-product-in-48-hours-and-changed-how-its-entire-company-ships-software</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Routing Billions of Tokens per Minute</title>

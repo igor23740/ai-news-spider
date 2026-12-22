@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:13:00 +0000</lastBuildDate>
-    <item>
-      <title>NVIDIA launches Nemotron 3.5 decision model for agents</title>
-      <link>https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents</link>
-      <description>NVIDIA has released Nemotron 3.5 Decision, an open 8B model that picks options for each agent step.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents</guid>
-      <pubDate>Tue, 15 Dec 2026 16:55:10 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 20:43:52 +0000</lastBuildDate>
     <item>
       <title>SOC 2 draft brings AI governance into enterprise security audits</title>
       <link>https://www.artificialintelligence-news.com/news/soc-2-draft-ai-governance-security-audits</link>
@@ -57,6 +50,20 @@
       <description>OpenAI has launched Voyager, a program giving companies and researchers access to new models, starting with GPT-Ada for chip design work.</description>
       <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design</guid>
       <pubDate>Mon, 21 Dec 2026 15:53:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>KISA uses AI to automate cybersecurity response</title>
+      <link>https://www.artificialintelligence-news.com/news/kisa-uses-ai-to-automate-cybersecurity-response</link>
+      <description>The Korea Internet &amp; Security Agency (KISA) has deployed AI that detects and analyses cyber threats, then generates response playbooks.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/kisa-uses-ai-to-automate-cybersecurity-response</guid>
+      <pubDate>Tue, 22 Dec 2026 18:11:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pharmaceutical group Laprophan scales in</title>
+      <link>https://www.artificialintelligence-news.com/news/pharmaceutical-group-laprophan-scales-in-house-ai</link>
+      <description>Laprophan has taken AI from experimentation into production across its Moroccan pharmaceutical group.</description>
+      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/pharmaceutical-group-laprophan-scales-in-house-ai</guid>
+      <pubDate>Tue, 22 Dec 2026 18:34:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

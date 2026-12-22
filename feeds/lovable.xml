@@ -8,77 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:27:27 +0000</lastBuildDate>
-    <item>
-      <title>Introducing Workspace Insights: See every project, govern with confidence</title>
-      <link>https://lovable.dev/blog/workspace-insights-govern-your-workspace</link>
-      <description>Workspace Insights brings every Enterprise project into one view in Security Center — see what</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/workspace-insights-govern-your-workspace</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Your Lovable app now works inside ChatGPT and Claude</title>
-      <link>https://lovable.dev/blog/agent-integrations</link>
-      <description>Starting today, you can make your Lovable app available inside AI tools — your users can use it directly in ChatGPT, Claude, or their AI tool of choice.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/agent-integrations</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable is the first coding agent platform to earn AIUC-1 certification</title>
-      <link>https://lovable.dev/blog/aiuc-1</link>
-      <description>Lovable is the first AI coding agent platform to achieve AIUC-1, the industry</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/aiuc-1</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Enterprise features July roundup</title>
-      <link>https://lovable.dev/blog/enterprise-features-july-roundup</link>
-      <description>A roundup of recent Lovable releases that give enterprise admins governance and control — AIUC-1 certification, reusable authentication, publishing controls, Workspace Insights, security scanning, and cleanup of abandoned apps.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/enterprise-features-july-roundup</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable apps can now work with your users</title>
-      <link>https://lovable.dev/blog/app-user-connectors</link>
-      <description>App user connectors let each person using your Lovable app connect their own tools, so it runs on their data with the permissions they already have.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/app-user-connectors</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A dedicated security page for every business built on Lovable</title>
-      <link>https://lovable.dev/blog/trust-centers-for-business</link>
-      <description>Every app published on Lovable now gets a trust center — a dedicated security page at your app</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/trust-centers-for-business</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable + Cerebras: investing in infrastructure that keeps up with your ideas</title>
-      <link>https://lovable.dev/blog/cerebras-partnership</link>
-      <description>Lovable is partnering with Cerebras to build toward dramatically reduced response times by 2027, so you spend less time waiting and more time building.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/cerebras-partnership</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>We just raised $400M in Series C funding to help people run their businesses</title>
-      <link>https://lovable.dev/blog/series-c</link>
-      <description>Lovable has raised $400 million in Series C funding at a $13.3 billion valuation, led by Menlo Ventures and the Scaleup Europe Fund, managed by EQT.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/series-c</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable now builds with Fable 5.1</title>
-      <link>https://lovable.dev/blog/fable-5-1-now-in-lovable</link>
-      <description>Lovable now builds with Fable 5.1. Early testing shows it</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/fable-5-1-now-in-lovable</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing the Lovable Partner Program</title>
-      <link>https://lovable.dev/blog/introducing-lovable-partner-program</link>
-      <description>The Lovable Partner Program helps experts and solution providers grow, and gives companies a trusted way to find partners who can build what they need.</description>
-      <guid isPermaLink="true">https://lovable.dev/blog/introducing-lovable-partner-program</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 16:11:33 +0000</lastBuildDate>
     <item>
       <title>Lovable + Salesforce: build the apps your team needs, where your team already works</title>
       <link>https://lovable.dev/blog/salesforce-partnership</link>
@@ -218,6 +148,76 @@
       <description>Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.</description>
       <guid isPermaLink="true">https://lovable.dev/blog/first-tender-offer</guid>
       <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Routing Billions of Tokens per Minute</title>
+      <link>https://lovable.dev/blog/routing-billions-of-tokens-per-minute</link>
+      <description>How Lovable built a robust LLM provider load balancer to handle billions of tokens per minute while preserving prompt caching and preventing rate limit exhaustion.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/routing-billions-of-tokens-per-minute</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>We Gave Our Agent a Vent Tool</title>
+      <link>https://lovable.dev/blog/we-gave-our-agent-a-vent-tool</link>
+      <description>How Lovable is self-improving every hour by learning from production friction and building a corpus of problems and solutions, and by letting our main agent send feedback directly to its creators using a vent tool.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/we-gave-our-agent-a-vent-tool</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>$85,000 in tokens later: What I learned from scaling agentic coding at Lovable</title>
+      <link>https://lovable.dev/blog/85000-in-tokens-later-scaling-agentic-coding-at-lovable</link>
+      <description>How a year of unrestricted token spend reshaped my development process — from plan-mode PRs to agent swarms shipping 150+ PRs a week.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/85000-in-tokens-later-scaling-agentic-coding-at-lovable</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we run swarms of AI hacking agents against ourselves in a game of capture the flag</title>
+      <link>https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves</link>
+      <description>How Lovable built an internal offensive security program around verifiable results, and how we orchestrate a swarm of AI hacking agents to find real vulnerabilities instead of noise.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we migrated lovable.dev away from Next.js and turned it into another Lovable app</title>
+      <link>https://lovable.dev/blog/how-we-migrated-lovable-dev-away-from-nextjs</link>
+      <description>42M monthly visitors, 400 routes and 850K lines of code moved from Next.js on Vercel to TanStack Start on Lovable—route by route, mostly by agents, with one 11-minute incident along the way.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-we-migrated-lovable-dev-away-from-nextjs</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Faster previews, soon powered by OJ</title>
+      <link>https://lovable.dev/blog/faster-previews-oj</link>
+      <description>Lovable previews are moving to OJ, a Rust-native dev server that starts them several times faster on a fraction of the memory. We are rolling it out gradually, and today OJ is open source in the Lovable GitHub organization.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/faster-previews-oj</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inside Chats: How Lovable</title>
+      <link>https://lovable.dev/blog/how-lovable-agents-work-together</link>
+      <description>Inside Chats: How Lovable</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-lovable-agents-work-together</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we built Lovable, and why we keep rebuilding it</title>
+      <link>https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it</link>
+      <description>Anton Osika shares lessons from building Lovable through 100,000 pull requests, from matching agent freedom to model ability to faster feedback loops and stateful sandboxes.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we moved our frontend off Firestore and built Lovable Realtime</title>
+      <link>https://lovable.dev/blog/lovable-realtime-service</link>
+      <description>How we replaced frontend Firestore listeners with a Go and NATS realtime service, with reactive authorization, server-shaped payloads, and 2.06 million live subscriptions.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/lovable-realtime-service</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The app is the benchmark</title>
+      <link>https://lovable.dev/blog/the-app-is-the-benchmark</link>
+      <description>How Lovable uses LovaBench to build apps, test them in a browser, and compare model scores with real user feedback.</description>
+      <guid isPermaLink="true">https://lovable.dev/blog/the-app-is-the-benchmark</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:21:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:03:35 +0000</lastBuildDate>
     <item>
       <title>Perplexity integrates with CrowdStrike Falcon</title>
       <link>https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</link>
@@ -64,6 +64,27 @@
       <description>Pre-built Teammates review pull requests, watch production, and prepare tested fixes in a team</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLM evaluation metrics: what to measure, when, and why</title>
+      <link>https://www.perplexity.ai/hub/blog/llm-evaluation-metrics</link>
+      <description>Learn which LLM evaluation metrics to use for RAG, agents, and safety, spot misleading scores, and build a scorecard.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/llm-evaluation-metrics</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Executive Assistant Teammate to end the year strong</title>
+      <link>https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift</link>
+      <description>Keep year-end deals moving, track budget decisions, and prep for January without spending the holidays in your inbox.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the improved Perplexity Search API</title>
+      <link>https://www.perplexity.ai/hub/blog/improving-perplexity-search-api</link>
+      <description>Our fastest and most accurate web search API yet, pushing the frontier across quality, latency, and cost.</description>
+      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/improving-perplexity-search-api</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

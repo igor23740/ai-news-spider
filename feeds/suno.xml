@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:29:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:13:30 +0000</lastBuildDate>
     <item>
       <title>Start a Spin: a new way to create on Suno</title>
       <link>https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno</link>
@@ -29,6 +29,13 @@
       <description>New features for more power and more control in Studio</description>
       <guid isPermaLink="true">https://suno.com/blog/studio-2-1</guid>
       <pubDate>Mon, 21 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gabry Ponte on technology, the power of the remix, and collaborating with Suno</title>
+      <link>https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix</link>
+      <description>Gabry Ponte has spent three decades turning melodies into anthems. He believes the best tools can expand what artists can do, including AI.</description>
+      <guid isPermaLink="true">https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix</guid>
+      <pubDate>Tue, 22 Dec 2026 18:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

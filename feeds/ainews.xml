@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:29:19 +0000</lastBuildDate>
-    <item>
-      <title>Huawei brings AI agents to cybersecurity operations in the Middle East</title>
-      <link>https://www.artificialintelligence-news.com/news/huawei-ai-agents-cybersecurity-middle-east</link>
-      <description>Huawei introduces three AI agents to help enterprises detect threats and automate incident response across networks.</description>
-      <guid isPermaLink="true">https://www.artificialintelligence-news.com/news/huawei-ai-agents-cybersecurity-middle-east</guid>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 16:13:00 +0000</lastBuildDate>
     <item>
       <title>NVIDIA launches Nemotron 3.5 decision model for agents</title>
       <link>https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents</link>

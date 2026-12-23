@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:08:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:17:11 +0000</lastBuildDate>
     <item>
       <title>2026 was the year we stopped hand-tuning agents and built a Harness Optimizer instead</title>
       <link>https://www.ai21.com/blog/stop-tuning-agents-by-hand-harness-optimizer</link>

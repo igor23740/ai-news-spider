@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:51:09 +0000</lastBuildDate>
-    <item>
-      <title>How agent harnesses reduce political censorship in open</title>
-      <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>
-      <description>We tested how agent harnesses and post-training change the way open-weight models answer politically sensitive questions.</description>
-      <guid isPermaLink="true">https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</guid>
-      <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 09:10:06 +0000</lastBuildDate>
     <item>
       <title>Modal-Bench: measuring coding agent performance on production cloud workloads</title>
       <link>https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads</link>

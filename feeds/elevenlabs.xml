@@ -8,26 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:17:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:58:48 +0000</lastBuildDate>
     <item>
-      <title>Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.</title>
-      <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
-      <description>Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/eleven-dubbing-v2-5</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Revolut Selects ElevenLabs Agents To Bolster Customer Support</title>
-      <link>https://elevenlabs.io/blog/revolut</link>
-      <description>Reducing time to ticket resolution by 8x with multilingual conversational agents.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/revolut</guid>
+      <title>Introducing Music V2, Our Groundbreaking New Music Model</title>
+      <link>https://elevenlabs.io/blog/introducing-music-v2</link>
+      <description>Better vocals, instrumentation, and arrangement across every genre, improved multilingual support plus capabilities that weren</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-music-v2</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ElevenMusic: Discover, Remix, Create, And Earn From Music</title>
-      <link>https://elevenlabs.io/blog/introducing-elevenmusic</link>
-      <description>The AI-powered platform for music discovery and creation, built on top of the ElevenLabs fully licensed music model.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-elevenmusic</guid>
+      <title>Poland Invests In ElevenLabs</title>
+      <link>https://elevenlabs.io/blog/poland-invests-in-elevenlabs</link>
+      <description>The Government of Poland has taken a stake in ElevenLabs. Through Vinci, part of the BGK Group, Poland joins Andreessen Horowitz, Sequoia, and ICONIQ as one of our investors.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/poland-invests-in-elevenlabs</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

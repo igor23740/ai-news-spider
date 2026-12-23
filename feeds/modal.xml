@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:43:38 +0000</lastBuildDate>
-    <item>
-      <title>How Inductive runs fast, isolated FEP simulations at scale on Modal</title>
-      <link>https://modal.com/blog/inductive-fep-simulations-modal</link>
-      <description>Free-energy perturbation simulations run on Modal, scaling across mixed hardware with highly variable demand.</description>
-      <guid isPermaLink="true">https://modal.com/blog/inductive-fep-simulations-modal</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 00:51:09 +0000</lastBuildDate>
     <item>
       <title>How agent harnesses reduce political censorship in open</title>
       <link>https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness</link>

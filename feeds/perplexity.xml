@@ -8,35 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:31:56 +0000</lastBuildDate>
-    <item>
-      <title>Perplexity integrates with CrowdStrike Falcon</title>
-      <link>https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</link>
-      <description>Run a CrowdStrike Falcon sensor in Perplexity Computer sandboxes and review agent sessions in your Falcon console.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Context poisoning: why AI chats go wrong and how to recover</title>
-      <link>https://www.perplexity.ai/hub/blog/context-poisoning</link>
-      <description>Learn what context poisoning is, how wrong details spread in AI chats, and how to spot, fix, and prevent it.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/context-poisoning</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Perplexity Guardian 1 Decider for cybersecurity</title>
-      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
-      <description>How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A software factory explained: costs, components, examples</title>
-      <link>https://www.perplexity.ai/hub/blog/software-factory</link>
-      <description>Learn what a software factory is, its six core components, real costs, and how Shopify, Stripe, and Spotify run them.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/software-factory</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 00:38:09 +0000</lastBuildDate>
     <item>
       <title>The emerging computer architecture of intelligence</title>
       <link>https://www.perplexity.ai/hub/blog/intelligence-architecture</link>
@@ -59,32 +31,11 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>LLM evaluation metrics: what to measure, when, and why</title>
-      <link>https://www.perplexity.ai/hub/blog/llm-evaluation-metrics</link>
-      <description>Learn which LLM evaluation metrics to use for RAG, agents, and safety, spot misleading scores, and build a scorecard.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/llm-evaluation-metrics</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Executive Assistant Teammate to end the year strong</title>
-      <link>https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift</link>
-      <description>Keep year-end deals moving, track budget decisions, and prep for January without spending the holidays in your inbox.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing the improved Perplexity Search API</title>
       <link>https://www.perplexity.ai/hub/blog/improving-perplexity-search-api</link>
       <description>Our fastest and most accurate web search API yet, pushing the frontier across quality, latency, and cost.</description>
       <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/improving-perplexity-search-api</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How do AI detectors work? A 101 guide with sample tests</title>
-      <link>https://www.perplexity.ai/hub/blog/how-do-ai-detectors-work</link>
-      <description>How do AI detectors work? Learn how perplexity, burstiness, and classifiers spot AI text, plus real sample tests.</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/how-do-ai-detectors-work</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

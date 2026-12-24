@@ -8,19 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:51:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:11:30 +0000</lastBuildDate>
     <item>
-      <title>MasterClass Brings AI Instructors To Life With ElevenLabs</title>
-      <link>https://elevenlabs.io/blog/masterclass</link>
-      <description>75% of users prefer voice interactions with MasterClass On Call</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/masterclass</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Klarna Reduces Time To Resolution By 10X With ElevenAgents</title>
-      <link>https://elevenlabs.io/blog/klarna</link>
-      <description>Klarna cut resolution times 10x for 35M US customers using ElevenLabs</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/klarna</guid>
+      <title>Introducing Procedures In ElevenAgents</title>
+      <link>https://elevenlabs.io/blog/procedures</link>
+      <description>Procedures let you define how your AI agents operate in common scenarios. Start building in natural language, or upload your existing SOPs.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/procedures</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

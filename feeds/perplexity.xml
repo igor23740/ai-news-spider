@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:11:59 +0000</lastBuildDate>
-    <item>
-      <title>Engineering Teammates take on everyday work</title>
-      <link>https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work</link>
-      <description>Pre-built Teammates review pull requests, watch production, and prepare tested fixes in a team</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 00:27:19 +0000</lastBuildDate>
     <item>
       <title>Introducing the improved Perplexity Search API</title>
       <link>https://www.perplexity.ai/hub/blog/improving-perplexity-search-api</link>

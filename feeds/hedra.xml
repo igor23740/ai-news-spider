@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:06:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:25:27 +0000</lastBuildDate>
     <item>
-      <title>EM² Robotics Data Selection: Garbage in, Garbage out, but without the Garbage</title>
-      <link>https://www.hedra.com/blog/em2-robotics-data-selection</link>
-      <description>TL;DR. EM²—Entropy Matching and Energy Minimizing—selects robot demonstrations by balancing starting-scene diversity with efficient motion.</description>
-      <guid isPermaLink="true">https://www.hedra.com/blog/em2-robotics-data-selection</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Guiding World-Model Post</title>
+      <link>https://www.hedra.com/blog/guiding-world-model-post-training-with-mint</link>
+      <description>TL;DR. We build on our earlier mINT studies to use mechanistic interpretability to choose how to post-train world models that fail to follow instructions.</description>
+      <guid isPermaLink="true">https://www.hedra.com/blog/guiding-world-model-post-training-with-mint</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

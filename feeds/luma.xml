@@ -8,63 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:26:03 +0000</lastBuildDate>
-    <item>
-      <title>HeyGen vs D-ID: AI Avatar Video Tools Compared</title>
-      <link>https://lumalabs.ai/news/heygen-vs-d-id</link>
-      <description>Compare HeyGen vs D-ID for AI avatar video creation, exploring features, pricing, voice cloning, and workflows, plus alternatives for cinematic brand campaigns.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/heygen-vs-d-id</guid>
-      <pubDate>Sat, 19 Dec 2026 01:51:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Leonardo AI vs Midjourney: Which Image Generator Is Better for Teams?</title>
-      <link>https://lumalabs.ai/news/leonardo-ai-vs-midjourney</link>
-      <description>Compare Leonardo AI vs Midjourney for image quality, editing, collaboration, and brand consistency, plus explore Luma AI for end-to-end creative production.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/leonardo-ai-vs-midjourney</guid>
-      <pubDate>Sat, 19 Dec 2026 02:09:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Synthesia vs Colossyan: Which AI Avatar Platform Is Better?</title>
-      <link>https://lumalabs.ai/news/synthesia-vs-colossyan</link>
-      <description>Compare Synthesia vs Colossyan on AI avatars, voice quality, multilingual support, and interactive training features to find the best platform for your team.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/synthesia-vs-colossyan</guid>
-      <pubDate>Sat, 19 Dec 2026 02:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stable Diffusion vs Midjourney: Which Should Creative Teams Use?</title>
-      <link>https://lumalabs.ai/news/stable-diffusion-vs-midjourney</link>
-      <description>Compare Stable Diffusion vs Midjourney for creative teams, exploring image quality, customization, editing capabilities, and campaign workflows to find the right AI tool.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/stable-diffusion-vs-midjourney</guid>
-      <pubDate>Sat, 19 Dec 2026 03:12:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Arcads vs Creatify: Which AI UGC Ad Tool Is Better?</title>
-      <link>https://lumalabs.ai/news/arcads-vs-creatify</link>
-      <description>Compare Arcads vs Creatify on AI avatars, UGC video generation, ad automation, and creative workflows to find the best tool for scaling campaigns.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/arcads-vs-creatify</guid>
-      <pubDate>Sat, 19 Dec 2026 03:34:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Runway vs Pika: Which AI Video Generator Is Better?</title>
-      <link>https://lumalabs.ai/news/runway-vs-pika</link>
-      <description>Runway vs Pika: Which AI Video Generator Is Better?</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/runway-vs-pika</guid>
-      <pubDate>Sat, 19 Dec 2026 03:49:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luma vs Node-Based Tools: Flora, Weave and ComfyUI for Non-Technical Designers</title>
-      <link>https://lumalabs.ai/news/luma-vs-node-based-tools</link>
-      <description>Compare Luma, Flora, Weave, and ComfyUI to understand AI design workflows, editing capabilities, and automation for non-technical creative teams.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/luma-vs-node-based-tools</guid>
-      <pubDate>Sat, 19 Dec 2026 04:16:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>28 Generative AI ROI for Creative Professionals Statistics</title>
-      <link>https://lumalabs.ai/news/generative-ai-roi-creative-professionals-statistics</link>
-      <description>Explore 28 generative AI ROI statistics revealing how creative teams save time, reduce production costs, improve content quality, and accelerate campaign delivery.</description>
-      <guid isPermaLink="true">https://lumalabs.ai/news/generative-ai-roi-creative-professionals-statistics</guid>
-      <pubDate>Sat, 19 Dec 2026 04:34:22 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 26 Dec 2026 08:59:10 +0000</lastBuildDate>
     <item>
       <title>Introducing Luma Build: the app store for creatives</title>
       <link>https://lumalabs.ai/news/introducing-luma-build</link>

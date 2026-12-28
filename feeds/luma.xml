@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:14:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:13:30 +0000</lastBuildDate>
     <item>
       <title>Introducing Luma Build: the app store for creatives</title>
       <link>https://lumalabs.ai/news/introducing-luma-build</link>
@@ -29,6 +29,111 @@
       <description>Most AI adoption challenges after the pilot are about people and process, not tech. A train, embed, integrate, measure plan for enterprise creative teams.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/ai-enablement-gap</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Room Design Tools: Redesign a Room From One Photo</title>
+      <link>https://lumalabs.ai/news/ai-room-design-tools</link>
+      <description>Explore the best AI room design tools for 2027. Compare features, free options, photo transformations, and editing capabilities to redesign any space.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-room-design-tools</guid>
+      <pubDate>Mon, 28 Dec 2026 03:29:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Image Generators in 2027: Quality, Creative Control, and Workflows Compared</title>
+      <link>https://lumalabs.ai/news/ai-image-generators</link>
+      <description>Compare the 10 best AI image generators in 2027, including features, image quality, pricing considerations, and creative workflows for professional campaigns.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-image-generators</guid>
+      <pubDate>Mon, 28 Dec 2026 03:29:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Photo Enhancers: Sharpen and Rescue Low-Quality Photos</title>
+      <link>https://lumalabs.ai/news/ai-photo-enhancers</link>
+      <description>Discover the best AI photo enhancers for 2027. Compare top tools for upscaling, sharpening, restoring old photos, and improving image quality.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-photo-enhancers</guid>
+      <pubDate>Mon, 28 Dec 2026 03:29:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Image Extenders: Expand a Photo Without Cropping</title>
+      <link>https://lumalabs.ai/news/ai-image-extenders</link>
+      <description>Compare the 12 best AI image extenders for 2027. Discover tools to expand photo backgrounds, adjust aspect ratios, and create campaign-ready images without cropping.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-image-extenders</guid>
+      <pubDate>Mon, 28 Dec 2026 04:15:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Photo Editors in 2027, Tested</title>
+      <link>https://lumalabs.ai/news/ai-photo-editors</link>
+      <description>Compare the 11 best AI photo editors in 2027, including features for precision editing, product photography, batch processing, and creative workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-photo-editors</guid>
+      <pubDate>Mon, 28 Dec 2026 04:49:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Image Combiners: Merge Two or More Photos Into One</title>
+      <link>https://lumalabs.ai/news/ai-image-combiners</link>
+      <description>Discover the best AI image combiners for 2027. Compare tools for merging photos, blending backgrounds, and creating seamless, editable compositions.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-image-combiners</guid>
+      <pubDate>Mon, 28 Dec 2026 04:52:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Sticker Generators</title>
+      <link>https://lumalabs.ai/news/ai-sticker-generators</link>
+      <description>Discover the 15 best AI sticker generators for 2027. Compare tools for custom designs, transparent backgrounds, vector exports, and commercial use.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-sticker-generators</guid>
+      <pubDate>Mon, 28 Dec 2026 05:07:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Tools to Restore Old Photos</title>
+      <link>https://lumalabs.ai/news/ai-tools-restore-old-photos</link>
+      <description>Discover the best AI photo restoration tools for 2027. Compare options for repairing scratches, colorizing photos, enhancing faces, and restoring old images.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-tools-restore-old-photos</guid>
+      <pubDate>Mon, 28 Dec 2026 06:02:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Agents for Marketing and Creative Teams</title>
+      <link>https://lumalabs.ai/news/ai-agents-marketing-creative-teams</link>
+      <description>Explore the best AI agents for marketing and creative teams in 2027. Compare tools for campaign production, content creation, automation, and more.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-agents-marketing-creative-teams</guid>
+      <pubDate>Mon, 28 Dec 2026 06:16:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Creative Operations Software for In-House Teams</title>
+      <link>https://lumalabs.ai/news/creative-operations-software-house-teams</link>
+      <description>Compare the best creative operations software for in-house teams. Explore tools for workflow automation, asset management, creative approvals, and campaign production.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/creative-operations-software-house-teams</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Image Generation APIs for Enterprise Products</title>
+      <link>https://lumalabs.ai/news/ai-image-generation-apis-enterprise-products</link>
+      <description>Compare the best AI image generation APIs for enterprise teams. Explore features, integrations, brand consistency, scalability, and commercial data protection.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-image-generation-apis-enterprise-products</guid>
+      <pubDate>Mon, 28 Dec 2026 06:49:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Video Tools for Post-Production Teams: HDR, EXR and 4K</title>
+      <link>https://lumalabs.ai/news/ai-video-tools-post-production-teams</link>
+      <description>Compare the best AI video tools for post-production teams. Explore HDR, EXR, 4K, color grading, and professional video editing workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-video-tools-post-production-teams</guid>
+      <pubDate>Mon, 28 Dec 2026 07:01:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Image Upscalers: 4K and 8K Tools Compared</title>
+      <link>https://lumalabs.ai/news/ai-image-upscalers</link>
+      <description>Compare the best AI image upscalers for 4K and 8K output. Explore features, image quality, pricing, and tools for professional creative workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-image-upscalers</guid>
+      <pubDate>Mon, 28 Dec 2026 07:12:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best Free AI Photo Editors: What Each Free Plan Lets You Edit</title>
+      <link>https://lumalabs.ai/news/free-ai-photo-editors</link>
+      <description>Compare the best free AI photo editors and see what each plan includes. Explore AI features, export limits, watermarks, and commercial usage rights.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/free-ai-photo-editors</guid>
+      <pubDate>Mon, 28 Dec 2026 07:22:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Avatar Generators for Profiles, Characters and Video</title>
+      <link>https://lumalabs.ai/news/ai-avatar-generators-profiles-characters-video</link>
+      <description>Compare the best AI avatar generators for profile images, character creation, and video. Explore features, use cases, animation, and creative workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-avatar-generators-profiles-characters-video</guid>
+      <pubDate>Mon, 28 Dec 2026 07:38:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

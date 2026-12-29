@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:02:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:06:34 +0000</lastBuildDate>
     <item>
-      <title>MasterClass Brings AI Instructors To Life With ElevenLabs</title>
-      <link>https://elevenlabs.io/blog/masterclass</link>
-      <description>75% of users prefer voice interactions with MasterClass On Call</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/masterclass</guid>
+      <title>Revolut Selects ElevenLabs Agents To Bolster Customer Support</title>
+      <link>https://elevenlabs.io/blog/revolut</link>
+      <description>Reducing time to ticket resolution by 8x with multilingual conversational agents.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/revolut</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Poland Invests In ElevenLabs</title>
+      <link>https://elevenlabs.io/blog/poland-invests-in-elevenlabs</link>
+      <description>The Government of Poland has taken a stake in ElevenLabs. Through Vinci, part of the BGK Group, Poland joins Andreessen Horowitz, Sequoia, and ICONIQ as one of our investors.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/poland-invests-in-elevenlabs</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

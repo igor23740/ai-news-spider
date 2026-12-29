@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:53:16 +0000</lastBuildDate>
     <item>
-      <title>One small nudge at initialization brings hidden RL updates back</title>
-      <link>https://www.ai21.com/blog/frozen-dither-faster-rl-training</link>
-      <description>BF16 rounding hides most early RL updates. Frozen Dither, one random offset at initialization, reaches baseline accuracy up to 3.2× sooner.</description>
-      <guid isPermaLink="true">https://www.ai21.com/blog/frozen-dither-faster-rl-training</guid>
-      <pubDate>Tue, 22 Dec 2026 09:05:23 +0000</pubDate>
+      <title>Zero-training reward hack detection with 60× fewer rollouts</title>
+      <link>https://www.ai21.com/blog/find-reward-hacks-before-rl-training</link>
+      <description>Adversarial Data Refiner (ADR) finds reward hacks in your evals and hardens the grader before RL training starts, using over 60× fewer rollouts.</description>
+      <guid isPermaLink="true">https://www.ai21.com/blog/find-reward-hacks-before-rl-training</guid>
+      <pubDate>Tue, 29 Dec 2026 09:07:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

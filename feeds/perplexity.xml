@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:29:22 +0000</lastBuildDate>
-    <item>
-      <title>How Perplexity made sessions faster</title>
-      <link>https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster</link>
-      <description>Perplexity engineers and Teammates cut in-app session loads on web with smarter data fetching and leaner rendering</description>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 01:27:33 +0000</lastBuildDate>
     <item>
       <title>Perplexity Academy: Practical AI skills in minutes</title>
       <link>https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time</link>

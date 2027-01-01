@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:02:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:30:29 +0000</lastBuildDate>
     <item>
-      <title>Introducing The Eleven Album: A Landmark Musical Release</title>
-      <link>https://elevenlabs.io/blog/introducing-the-eleven-album</link>
-      <description>Created in collaboration with world-class artists and Eleven Music, our model for generating fully original, studio-quality compositions.</description>
-      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-the-eleven-album</guid>
+      <title>Enterprise Voice AI, Deployed Locally</title>
+      <link>https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally</link>
+      <description>ElevenLabs can now be deployed on-premise and on-device. This expands our deployment options beyond cloud and VPC, to cover the full range of enterprise environments.</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Music V2, Our Groundbreaking New Music Model</title>
+      <link>https://elevenlabs.io/blog/introducing-music-v2</link>
+      <description>Better vocals, instrumentation, and arrangement across every genre, improved multilingual support plus capabilities that weren</description>
+      <guid isPermaLink="true">https://elevenlabs.io/blog/introducing-music-v2</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:05:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:58:54 +0000</lastBuildDate>
     <item>
       <title>Best AI Room Design Tools: Redesign a Room From One Photo</title>
       <link>https://lumalabs.ai/news/ai-room-design-tools</link>
@@ -113,6 +113,41 @@
       <description>Compare the best AI avatar generators for profile images, character creation, and video. Explore features, use cases, animation, and creative workflows.</description>
       <guid isPermaLink="true">https://lumalabs.ai/news/ai-avatar-generators-profiles-characters-video</guid>
       <pubDate>Mon, 28 Dec 2026 07:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Avatar Video Generators</title>
+      <link>https://lumalabs.ai/news/ai-avatar-video-generators</link>
+      <description>Discover the 12 best AI avatar video generators for 2027. Compare tools for realistic avatars, multilingual videos, training, marketing, and creative production.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-avatar-video-generators</guid>
+      <pubDate>Fri, 01 Jan 2027 14:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Outfit Generators: Try a Look Before You Shoot It</title>
+      <link>https://lumalabs.ai/news/ai-outfit-generators</link>
+      <description>Explore the 11 best AI outfit generators to preview realistic fashion looks, test virtual try-ons, streamline wardrobe planning, and prepare campaign-ready assets before shoots.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-outfit-generators</guid>
+      <pubDate>Fri, 01 Jan 2027 14:38:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Influencer Generators for Brands</title>
+      <link>https://lumalabs.ai/news/ai-influencer-generators-brands</link>
+      <description>Compare the 15 best AI influencer generators for brands, featuring character consistency, video creation, campaign controls, and tools for scalable virtual influencer marketing.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-influencer-generators-brands</guid>
+      <pubDate>Fri, 01 Jan 2027 15:06:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Comic Generators: Turn a Script Into Panels</title>
+      <link>https://lumalabs.ai/news/ai-comic-generators</link>
+      <description>Discover the 10 best AI comic generators for 2027. Compare tools for script-to-panel creation, character consistency, editing, and visual storytelling.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-comic-generators</guid>
+      <pubDate>Fri, 01 Jan 2027 15:09:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Best AI Infographic Generators</title>
+      <link>https://lumalabs.ai/news/ai-infographic-generators</link>
+      <description>Explore the 11 best AI infographic generators for 2027. Compare features for data visualization, document conversion, editing, and professional design workflows.</description>
+      <guid isPermaLink="true">https://lumalabs.ai/news/ai-infographic-generators</guid>
+      <pubDate>Fri, 01 Jan 2027 15:24:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
